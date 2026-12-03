@@ -29,3 +29,9 @@ v8project.local.yaml
 # Побічні файли платформи
 ConfigDumpInfo.xml
 DumpFilesIndex.txt
+# v8storagekit: процес
+.agents/out/
+.agents/sdd/
+.agents/private/
+.agents/briefs/
+.agents/kit.profile.local.json
