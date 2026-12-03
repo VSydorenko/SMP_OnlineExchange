@@ -2,7 +2,6 @@
 # Структуру джерел (типи, шляхи) описує СМП_ОнлайнОбменДанными/v8project.yaml;
 # тут — лише truth кожного джерела й те, чого Unica не знає.
 version: 1
-kitVersion: 1.2.0
 product: OnlineExchange
 mainBranch: master
 
