@@ -1,0 +1,29 @@
+{
+  "v8storagekit": {
+    "version": "2.0.40"
+  },
+  "pr": {
+    "base": "master",
+    "mergeMethod": "merge"
+  },
+  "workspace": {
+    "mode": "shared"
+  },
+  "docs": {
+    "specs": "docs/specs",
+    "docs": "docs"
+  },
+  "research": {
+    "corpus": [
+      "CLAUDE.md",
+      "README.md",
+      "docs/**/*.md"
+    ]
+  },
+  "review": {
+    "exclude": [
+      "**/ConfigDumpInfo.xml",
+      "**/DumpFilesIndex.txt"
+    ]
+  }
+}
