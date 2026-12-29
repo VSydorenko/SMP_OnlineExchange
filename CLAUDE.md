@@ -149,8 +149,8 @@ Claude Code: робоча копія задачі — `pr-gate start` (`.worktre
   доповідь; служби, реєстр, `nethasp.ini` не чіпати.
 - **Push, PR і злиття — через `pr-gate` (`open`, `ready`, `land`) без запиту**: код `pr-gate` пушить
   лише поточну гілку в однойменну звичайним push, ніколи головну чи `storage/*`, і зливає лише PR цього репозиторію
-  на голові, яку прочитав. **Голі `git push`, `gh pr create`, `gh pr merge` і `gh release` — лише за явним
-  проханням** (у `.claude/settings.json` — `ask`); force push — лише за явним проханням. Дзеркала `storage/*`
+  на голові, яку прочитав. Для голих `git push`, `gh pr create`, `gh pr merge` і `gh release` проєкт власних
+  обмежень не має — діють глобальні правила користувача. Дзеркала `storage/*`
   в origin пушить сам `kit sync -Apply` (лише fast-forward); людині цей push не передають.
 
 ## Дозволи
@@ -161,8 +161,8 @@ Claude Code: робоча копія задачі — `pr-gate start` (`.worktre
 Хук `SessionStart` поставляє сам плагін. Команди kit (`kit sync|verify|…`) — з підтвердженням
 (правила дозволів працюють за префіксом, і дозвіл на прев'ю дозволив би `-Apply`). Команди
 процесу, що лише читають чи пишуть у `.agents/` і тимчасові дерева, — без запиту, кожна у двох
-формах, `Bash(…)` і `PowerShell(…)` (перелік — `permissions.allow`); дії назовні — лише `pr-gate open`,
-`pr-gate ready` і `pr-gate land` без запиту (межу тримає код `pr-gate`, а не префікс дозволу); голі
-`git push`, `gh pr create`, `gh pr merge`, `gh release` і сам `kit-setup` — з запитом.
+формах, `Bash(…)` і `PowerShell(…)` (перелік — `permissions.allow`); `pr-gate open`, `pr-gate ready` і
+`pr-gate land` — теж без запиту (межу тримає код `pr-gate`, а не префікс дозволу). Для голих `git push`,
+`gh pr create`, `gh pr merge`, `gh release` діють глобальні правила користувача; `kit-setup` — з запитом.
 Права не автоматизуються: `kit-setup` лише звітує про відхилення `.claude/settings.json` від цільового стану
 плагіна (`templates/settings.json`), а правки робить людина чи агент за її згодою штатними засобами Claude Code.

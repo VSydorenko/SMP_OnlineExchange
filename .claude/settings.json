@@ -41,16 +41,6 @@
       "mcp__plugin_unica_unica__unica_run",
       "mcp__plugin_unica_unica__unica_apply"
     ],
-    "ask": [
-      "Bash(git push:*)",
-      "PowerShell(git push:*)",
-      "Bash(gh pr create:*)",
-      "PowerShell(gh pr create:*)",
-      "Bash(gh pr merge:*)",
-      "PowerShell(gh pr merge:*)",
-      "Bash(gh release:*)",
-      "PowerShell(gh release:*)"
-    ],
     "deny": [
       "Bash(gitsync:*)",
       "Bash(oscript:*)"
