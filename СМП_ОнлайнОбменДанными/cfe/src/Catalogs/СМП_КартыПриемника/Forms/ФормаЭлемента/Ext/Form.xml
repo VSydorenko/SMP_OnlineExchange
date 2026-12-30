@@ -1,0 +1,1079 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
+		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Шапка</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<InputField name="ОбъектПредставление" id="5">
+					<DataPath>ОбъектПредставление</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Объект базы</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Об'єкт бази</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>После выбора объект не меняется: для другого объекта создайте новую карту</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Після вибору об'єкт не змінюється: для іншого об'єкта створіть нову картку</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ChoiceButton>true</ChoiceButton>
+					<InputHint>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выберите справочник или документ</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Виберіть довідник або документ</v8:content>
+						</v8:item>
+					</InputHint>
+					<ContextMenu name="ОбъектПредставлениеКонтекстноеМеню" id="6"/>
+					<ExtendedTooltip name="ОбъектПредставлениеРасширеннаяПодсказка" id="7"/>
+					<Events>
+						<Event name="StartChoice">ОбъектПредставлениеНачалоВыбора</Event>
+					</Events>
+				</InputField>
+				<InputField name="Наименование" id="8">
+					<DataPath>Объект.Description</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя метода</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Назва методу</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="10"/>
+				</InputField>
+				<InputField name="Владелец" id="11">
+					<DataPath>Объект.Owner</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Набор карт</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Набір карток</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ВладелецКонтекстноеМеню" id="12"/>
+					<ExtendedTooltip name="ВладелецРасширеннаяПодсказка" id="13"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Pages name="Страницы" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Страницы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Сторінки</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="СтраницыРасширеннаяПодсказка" id="4"/>
+			<ChildItems>
+				<Page name="СтраницаРеквизиты" id="14">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Реквизиты</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Реквізити</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<ExtendedTooltip name="СтраницаРеквизитыРасширеннаяПодсказка" id="15"/>
+					<ChildItems>
+						<CheckBoxField name="ТолькоИспользованные" id="16">
+							<DataPath>ТолькоИспользованные</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Только используемые</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Лише використані</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ТолькоИспользованныеКонтекстноеМеню" id="17"/>
+							<ExtendedTooltip name="ТолькоИспользованныеРасширеннаяПодсказка" id="18"/>
+							<Events>
+								<Event name="OnChange">ТолькоИспользованныеПриИзменении</Event>
+							</Events>
+						</CheckBoxField>
+						<Table name="РеквизитыШапки" id="19">
+							<DataPath>СтрокиРеквизитов</DataPath>
+							<RowFilter xsi:nil="true"/>
+							<ContextMenu name="РеквизитыШапкиКонтекстноеМеню" id="20"/>
+							<AutoCommandBar name="РеквизитыШапкиКоманднаяПанель" id="21">
+								<ChildItems>
+									<Button name="РеквизитыШапкиВключитьОбязательные" id="58">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ВключитьОбязательные</CommandName>
+										<ExtendedTooltip name="РеквизитыШапкиВключитьОбязательныеРасширеннаяПодсказка" id="59"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
+							<ExtendedTooltip name="РеквизитыШапкиРасширеннаяПодсказка" id="22"/>
+							<SearchStringAddition name="РеквизитыШапкиСтрокаПоиска" id="23">
+								<AdditionSource>
+									<Item>РеквизитыШапки</Item>
+									<Type>SearchStringRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РеквизитыШапкиСтрокаПоискаКонтекстноеМеню" id="24"/>
+								<ExtendedTooltip name="РеквизитыШапкиСтрокаПоискаРасширеннаяПодсказка" id="25"/>
+							</SearchStringAddition>
+							<ViewStatusAddition name="РеквизитыШапкиСостояниеПросмотра" id="26">
+								<AdditionSource>
+									<Item>РеквизитыШапки</Item>
+									<Type>ViewStatusRepresentation</Type>
+								</AdditionSource>
+								<ContextMenu name="РеквизитыШапкиСостояниеПросмотраКонтекстноеМеню" id="27"/>
+								<ExtendedTooltip name="РеквизитыШапкиСостояниеПросмотраРасширеннаяПодсказка" id="28"/>
+							</ViewStatusAddition>
+							<SearchControlAddition name="РеквизитыШапкиУправлениеПоиском" id="29">
+								<AdditionSource>
+									<Item>РеквизитыШапки</Item>
+									<Type>SearchControl</Type>
+								</AdditionSource>
+								<ContextMenu name="РеквизитыШапкиУправлениеПоискомКонтекстноеМеню" id="30"/>
+								<ExtendedTooltip name="РеквизитыШапкиУправлениеПоискомРасширеннаяПодсказка" id="31"/>
+							</SearchControlAddition>
+							<Events>
+								<Event name="OnActivateRow">РеквизитыШапкиПриАктивизацииСтроки</Event>
+								<Event name="OnActivateCell">РеквизитыШапкиПриАктивизацииЯчейки</Event>
+								<Event name="BeforeRowChange">РеквизитыШапкиПередНачаломИзменения</Event>
+							</Events>
+							<ChildItems>
+								<CheckBoxField name="РеквизитыШапкиИспользовать" id="34">
+									<DataPath>СтрокиРеквизитов.Использовать</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Использовать</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Використовувати</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="РеквизитыШапкиИспользоватьКонтекстноеМеню" id="35"/>
+									<ExtendedTooltip name="РеквизитыШапкиИспользоватьРасширеннаяПодсказка" id="36"/>
+								</CheckBoxField>
+								<InputField name="РеквизитыШапкиПредставление" id="37">
+									<DataPath>СтрокиРеквизитов.Представление</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Реквизит</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Реквізит</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="РеквизитыШапкиПредставлениеКонтекстноеМеню" id="38"/>
+									<ExtendedTooltip name="РеквизитыШапкиПредставлениеРасширеннаяПодсказка" id="39"/>
+								</InputField>
+								<InputField name="РеквизитыШапкиТипПредставление" id="40">
+									<DataPath>СтрокиРеквизитов.ТипПредставление</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Тип</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Тип</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="РеквизитыШапкиТипПредставлениеКонтекстноеМеню" id="41"/>
+									<ExtendedTooltip name="РеквизитыШапкиТипПредставлениеРасширеннаяПодсказка" id="42"/>
+								</InputField>
+								<CheckBoxField name="РеквизитыШапкиПринимать" id="43">
+									<DataPath>СтрокиРеквизитов.Принимать</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Принимать от отправителя</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Приймати від відправника</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="РеквизитыШапкиПриниматьКонтекстноеМеню" id="44"/>
+									<ExtendedTooltip name="РеквизитыШапкиПриниматьРасширеннаяПодсказка" id="45"/>
+									<Events>
+										<Event name="OnChange">РеквизитыШапкиПриниматьПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<CheckBoxField name="РеквизитыШапкиОбязательно" id="46">
+									<DataPath>СтрокиРеквизитов.Обязательно</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Обязательно</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Обов'язково</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="РеквизитыШапкиОбязательноКонтекстноеМеню" id="47"/>
+									<ExtendedTooltip name="РеквизитыШапкиОбязательноРасширеннаяПодсказка" id="48"/>
+									<Events>
+										<Event name="OnChange">РеквизитыШапкиОбязательноПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<InputField name="РеквизитыШапкиСпособ" id="49">
+									<DataPath>СтрокиРеквизитов.Способ</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Если не передано</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Якщо не передано</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="РеквизитыШапкиСпособКонтекстноеМеню" id="50"/>
+									<ExtendedTooltip name="РеквизитыШапкиСпособРасширеннаяПодсказка" id="51"/>
+									<Events>
+										<Event name="OnChange">РеквизитыШапкиСпособПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="РеквизитыШапкиЧтоИменно" id="52">
+									<DataPath>СтрокиРеквизитов.ЧтоИменно</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Что именно</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Що саме</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="РеквизитыШапкиЧтоИменноКонтекстноеМеню" id="53"/>
+									<ExtendedTooltip name="РеквизитыШапкиЧтоИменноРасширеннаяПодсказка" id="54"/>
+									<Events>
+										<Event name="OnChange">РеквизитыШапкиЧтоИменноПриИзменении</Event>
+										<Event name="StartChoice">РеквизитыШапкиЧтоИменноНачалоВыбора</Event>
+									</Events>
+								</InputField>
+								<CheckBoxField name="РеквизитыШапкиНеМенятьЗаполненное" id="55">
+									<DataPath>СтрокиРеквизитов.НеМенятьЗаполненное</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Не изменять заполненное</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Не міняти заповнене</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="РеквизитыШапкиНеМенятьЗаполненноеКонтекстноеМеню" id="56"/>
+									<ExtendedTooltip name="РеквизитыШапкиНеМенятьЗаполненноеРасширеннаяПодсказка" id="57"/>
+									<Events>
+										<Event name="OnChange">РеквизитыШапкиНеМенятьЗаполненноеПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+							</ChildItems>
+						</Table>
+						<UsualGroup name="ГруппаНастройкиРеквизита" id="32">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Настройки реквизита</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Налаштування реквізиту</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Vertical</Group>
+							<Representation>NormalSeparation</Representation>
+							<ShowTitle>true</ShowTitle>
+							<ExtendedTooltip name="ГруппаНастройкиРеквизитаРасширеннаяПодсказка" id="33"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаПолеМетода" id="60">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Поле метода</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Поле методу</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Horizontal</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаПолеМетодаРасширеннаяПодсказка" id="61"/>
+									<ChildItems>
+										<InputField name="Поле" id="67">
+											<DataPath>Items.РеквизитыШапки.CurrentData.Поле</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Имя поля</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uk</v8:lang>
+													<v8:content>Ім'я поля</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Имя, под которым отправитель передает значение</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uk</v8:lang>
+													<v8:content>Ім'я, під яким відправник передає значення</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ContextMenu name="ПолеКонтекстноеМеню" id="68"/>
+											<ExtendedTooltip name="ПолеРасширеннаяПодсказка" id="69"/>
+											<Events>
+												<Event name="OnChange">ПолеПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="ВидПоля" id="70">
+											<DataPath>Items.РеквизитыШапки.CurrentData.ВидПоля</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Вид поля</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uk</v8:lang>
+													<v8:content>Вид поля</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Чем отправитель передает значение: ссылкой, значением из списка или текстом</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uk</v8:lang>
+													<v8:content>Чим відправник передає значення: посиланням, значенням зі списку чи текстом</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ClearButton>true</ClearButton>
+											<ContextMenu name="ВидПоляКонтекстноеМеню" id="71"/>
+											<ExtendedTooltip name="ВидПоляРасширеннаяПодсказка" id="72"/>
+											<Events>
+												<Event name="OnChange">ВидПоляПриИзменении</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<InputField name="Комментарий" id="62">
+									<DataPath>Items.РеквизитыШапки.CurrentData.Комментарий</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Комментарий</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Коментар</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="КомментарийКонтекстноеМеню" id="63"/>
+									<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="64"/>
+								</InputField>
+								<UsualGroup name="ГруппаПоляПоиска" id="65">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Поля поиска</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Поля пошуку</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>true</ShowTitle>
+									<Visible>false</Visible>
+									<ExtendedTooltip name="ГруппаПоляПоискаРасширеннаяПодсказка" id="66"/>
+									<ChildItems>
+										<InputField name="ТипПоиска" id="73">
+											<DataPath>Items.РеквизитыШапки.CurrentData.ТипПоиска</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Искать среди</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uk</v8:lang>
+													<v8:content>Шукати серед</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ТипПоискаКонтекстноеМеню" id="74"/>
+											<ExtendedTooltip name="ТипПоискаРасширеннаяПодсказка" id="75"/>
+											<Events>
+												<Event name="OnChange">ТипПоискаПриИзменении</Event>
+											</Events>
+										</InputField>
+										<Table name="ПоляПоиска" id="76">
+											<DataPath>СтрокиПоиска</DataPath>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="ПоляПоискаКонтекстноеМеню" id="77"/>
+											<AutoCommandBar name="ПоляПоискаКоманднаяПанель" id="78"/>
+											<ExtendedTooltip name="ПоляПоискаРасширеннаяПодсказка" id="79"/>
+											<SearchStringAddition name="ПоляПоискаСтрокаПоиска" id="80">
+												<AdditionSource>
+													<Item>ПоляПоиска</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПоляПоискаСтрокаПоискаКонтекстноеМеню" id="81"/>
+												<ExtendedTooltip name="ПоляПоискаСтрокаПоискаРасширеннаяПодсказка" id="82"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="ПоляПоискаСостояниеПросмотра" id="83">
+												<AdditionSource>
+													<Item>ПоляПоиска</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="ПоляПоискаСостояниеПросмотраКонтекстноеМеню" id="84"/>
+												<ExtendedTooltip name="ПоляПоискаСостояниеПросмотраРасширеннаяПодсказка" id="85"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="ПоляПоискаУправлениеПоиском" id="86">
+												<AdditionSource>
+													<Item>ПоляПоиска</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="ПоляПоискаУправлениеПоискомКонтекстноеМеню" id="87"/>
+												<ExtendedTooltip name="ПоляПоискаУправлениеПоискомРасширеннаяПодсказка" id="88"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="OnActivateCell">ПоляПоискаПриАктивизацииЯчейки</Event>
+												<Event name="BeforeRowChange">ПоляПоискаПередНачаломИзменения</Event>
+												<Event name="OnStartEdit">ПоляПоискаПриНачалеРедактирования</Event>
+												<Event name="AfterDeleteRow">ПоляПоискаПослеУдаления</Event>
+											</Events>
+											<ChildItems>
+												<InputField name="ПоляПоискаРеквизитЦели" id="89">
+													<DataPath>СтрокиПоиска.РеквизитЦели</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Поле искомого объекта</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uk</v8:lang>
+															<v8:content>Поле шуканого об'єкта</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ПоляПоискаРеквизитЦелиКонтекстноеМеню" id="90"/>
+													<ExtendedTooltip name="ПоляПоискаРеквизитЦелиРасширеннаяПодсказка" id="91"/>
+													<Events>
+														<Event name="OnChange">ПоляПоискаРеквизитЦелиПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="ПоляПоискаСпособ" id="92">
+													<DataPath>СтрокиПоиска.Способ</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Чем заполнить</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uk</v8:lang>
+															<v8:content>Чим заповнити</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ПоляПоискаСпособКонтекстноеМеню" id="93"/>
+													<ExtendedTooltip name="ПоляПоискаСпособРасширеннаяПодсказка" id="94"/>
+													<Events>
+														<Event name="OnChange">ПоляПоискаСпособПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="ПоляПоискаЧтоИменно" id="95">
+													<DataPath>СтрокиПоиска.ЧтоИменно</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Что именно</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uk</v8:lang>
+															<v8:content>Що саме</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ПоляПоискаЧтоИменноКонтекстноеМеню" id="96"/>
+													<ExtendedTooltip name="ПоляПоискаЧтоИменноРасширеннаяПодсказка" id="97"/>
+													<Events>
+														<Event name="OnChange">ПоляПоискаЧтоИменноПриИзменении</Event>
+														<Event name="StartChoice">ПоляПоискаЧтоИменноНачалоВыбора</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.СМП_КартыПриемника</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ОбъектПредставление" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Объект базы</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Об'єкт бази</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>250</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТолькоИспользованные" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Только используемые</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Лише використані</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СтрокиРеквизитов" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Реквизиты</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Реквізити</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Columns>
+				<Column name="КлючИсточника" id="1">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ИдентификаторИсточника" id="2">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ИдентификаторСтроки" id="3">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Таблица" id="4">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Реквизит" id="5">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Представление" id="6">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>250</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТипРеквизита" id="7">
+					<Type>
+						<v8:Type>v8:TypeDescription</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ТипПредставление" id="8">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>250</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Стандартный" id="9">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Обязательный" id="10">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Состояние" id="11">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НетВМетаданных" id="12">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЕстьВКарте" id="13">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЗначениеВозможно" id="14">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПоискВозможен" id="15">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЕстьУсловия" id="16">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ОбъектПоискаПоТипу" id="17">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>150</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ВидПоляПоТипу" id="18">
+					<Type>
+						<v8:Type>cfg:EnumRef.СМП_ВидыПоляКарты</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Использовать" id="19">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Принимать" id="20">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Обязательно" id="21">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НеМенятьЗаполненное" id="22">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Поле" id="23">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ВидПоля" id="24">
+					<Type>
+						<v8:Type>cfg:EnumRef.СМП_ВидыПоляКарты</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Способ" id="25">
+					<Type>
+						<v8:Type>cfg:EnumRef.СМП_СпособыЗаполнения</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЧтоИменно" id="26">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Что именно</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Що саме</v8:content>
+						</v8:item>
+					</Title>
+					<Type/>
+				</Column>
+				<Column name="ПустоеЗначение" id="27">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ИсточникПуть" id="28">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>1000</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПутьПредставление" id="29">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗначениеКарты" id="30">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Значення</v8:content>
+						</v8:item>
+					</Title>
+					<Type/>
+				</Column>
+				<Column name="ЗначениеСтрокой" id="31">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>1000</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗначениеТекст" id="32">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>250</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗначениеИзменено" id="33">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НеВосстановлено" id="34">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ТипПоиска" id="35">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>150</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПоискПредставление" id="36">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="УсловияПредставление" id="37">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Комментарий" id="38">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>500</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="СтрокиПоиска" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поля поиска</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Поля пошуку</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<SavedData>true</SavedData>
+			<Columns>
+				<Column name="ИдентификаторСтроки" id="1">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="РеквизитЦели" id="2">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>100</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="РеквизитПредставление" id="3">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>250</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ТипРеквизита" id="4">
+					<Type>
+						<v8:Type>v8:TypeDescription</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЗначениеВозможно" id="5">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="Способ" id="6">
+					<Type>
+						<v8:Type>cfg:EnumRef.СМП_СпособыЗаполнения</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЧтоИменно" id="7">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Что именно</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Що саме</v8:content>
+						</v8:item>
+					</Title>
+					<Type/>
+				</Column>
+				<Column name="ПустоеЗначение" id="8">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ИсточникПуть" id="9">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>1000</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПутьПредставление" id="10">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗначениеКарты" id="11">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Значення</v8:content>
+						</v8:item>
+					</Title>
+					<Type/>
+				</Column>
+				<Column name="ЗначениеСтрокой" id="12">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>1000</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗначениеТекст" id="13">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>250</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗначениеИзменено" id="14">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НеВосстановлено" id="15">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ВключитьОбязательные" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Включить обязательные</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Увімкнути обов'язкові</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Включить все реквизиты, заполнения которых требует конфигурация, как принимаемые и обязательные</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Увімкнути всі реквізити, заповнення яких вимагає конфігурація, як прийняті й обов'язкові</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВключитьОбязательные</Action>
+		</Command>
+	</Commands>
+</Form>
