@@ -3221,6 +3221,7 @@
 			</TabularSection>
 			<Form>ФормаЭлемента</Form>
 			<Form>ФормаВыбораОбъекта</Form>
+			<Form>ФормаВыбораПути</Form>
 		</ChildObjects>
 	</Catalog>
 </MetaDataObject>
