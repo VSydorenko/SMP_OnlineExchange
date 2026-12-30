@@ -511,10 +511,11 @@
 												<Event name="BeforeRowChange">ПоляПоискаПередНачаломИзменения</Event>
 												<Event name="OnStartEdit">ПоляПоискаПриНачалеРедактирования</Event>
 												<Event name="AfterDeleteRow">ПоляПоискаПослеУдаления</Event>
+												<Event name="OnActivateRow">ПоляПоискаПриАктивизацииСтроки</Event>
 											</Events>
 											<ChildItems>
-												<InputField name="ПоляПоискаРеквизитЦели" id="89">
-													<DataPath>СтрокиПоиска.РеквизитЦели</DataPath>
+												<InputField name="ПоляПоискаРеквизитЦели" id="98">
+													<DataPath>СтрокиПоиска.РеквизитПредставление</DataPath>
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
@@ -525,8 +526,8 @@
 															<v8:content>Поле шуканого об'єкта</v8:content>
 														</v8:item>
 													</Title>
-													<ContextMenu name="ПоляПоискаРеквизитЦелиКонтекстноеМеню" id="90"/>
-													<ExtendedTooltip name="ПоляПоискаРеквизитЦелиРасширеннаяПодсказка" id="91"/>
+													<ContextMenu name="ПоляПоискаРеквизитЦелиКонтекстноеМеню" id="99"/>
+													<ExtendedTooltip name="ПоляПоискаРеквизитЦелиРасширеннаяПодсказка" id="100"/>
 													<Events>
 														<Event name="OnChange">ПоляПоискаРеквизитЦелиПриИзменении</Event>
 													</Events>
@@ -911,6 +912,21 @@
 						</v8:StringQualifiers>
 					</Type>
 				</Column>
+				<Column name="НеЧитается" id="39">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НомерСтрокиКарты" id="40">
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>5</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
 			</Columns>
 		</Attribute>
 		<Attribute name="СтрокиПоиска" id="5">
@@ -1048,7 +1064,27 @@
 						<v8:Type>xs:boolean</v8:Type>
 					</Type>
 				</Column>
+				<Column name="НеЧитается" id="16">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
 			</Columns>
+		</Attribute>
+		<Attribute name="ИсточникКопии" id="39">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Источник копии</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Джерело копії</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.СМП_КартыПриемника</v8:Type>
+			</Type>
 		</Attribute>
 	</Attributes>
 	<Commands>

@@ -10,9 +10,10 @@
 			<v8:content>Вибір об'єкта бази</v8:content>
 		</v8:item>
 	</Title>
+	<Width>100</Width>
+	<Height>30</Height>
 	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
-	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<ChildItems>
 			<Button name="ФормаВыбрать" id="23">
@@ -111,13 +112,6 @@
 		</Table>
 	</ChildItems>
 	<Attributes>
-		<Attribute name="Объект" id="1">
-			<Type>
-				<v8:Type>cfg:CatalogObject.СМП_КартыПриемника</v8:Type>
-			</Type>
-			<MainAttribute>true</MainAttribute>
-			<SavedData>true</SavedData>
-		</Attribute>
 		<Attribute name="Объекты" id="2">
 			<Title>
 				<v8:item>
