@@ -51,6 +51,10 @@
 					<v8:lang>ru</v8:lang>
 					<v8:content>simplyExchange</v8:content>
 				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>simplyExchange</v8:content>
+				</v8:item>
 			</Synonym>
 			<Comment/>
 			<ConfigurationExtensionPurpose>AddOn</ConfigurationExtensionPurpose>
@@ -68,6 +72,7 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Language>Украинский</Language>
 			<Subsystem>СМП_ОнлайнОбменДанными</Subsystem>
 			<CommonPicture>СМП_ОбъектыМетаданных</CommonPicture>
 			<CommonPicture>СМП_ДлительнаяОперация80</CommonPicture>

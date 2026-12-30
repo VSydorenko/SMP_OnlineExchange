@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Form>
+	<Commands>
+		<Command name="ПроверитьКод" id="1">
+			<Action>ПроверитьКод</Action>
+		</Command>
+	</Commands>
+</Form>

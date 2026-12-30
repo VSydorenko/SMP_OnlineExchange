@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaDataObject>
+	<Synonym>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Набор карт</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uk</v8:lang>
+			<v8:content>Набір карток</v8:content>
+		</v8:item>
+	</Synonym>
+	<xr:Synonym/>
+	<Title formatted="false">
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Набор карт</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uk</v8:lang>
+			<v8:content>Набір карток</v8:content>
+		</v8:item>
+	</Title>
+</MetaDataObject>
