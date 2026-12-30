@@ -11,3 +11,7 @@ source-set:
   - name: СМП_ОнлайнОбменДанными
     type: EXTENSION
     path: 'cfe/src'
+  # Тести YaXUnit: кличуть рушій YAXUNIT, якого в клієнта немає, тож у постачання не йдуть.
+  - name: СМП_ОнлайнОбменДанными_Tests
+    type: EXTENSION
+    path: 'tests/src'

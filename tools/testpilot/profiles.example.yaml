@@ -1,0 +1,17 @@
+# Зразок профілів 1c-testpilot. Робочий файл — .agents/private/testpilot/profiles.yaml
+# (гітігнорований): рядки підключення й логіни в git не потрапляють.
+# base/user бери з СМП_ОнлайнОбменДанными/v8project.local.yaml (infobases.origin).
+# Лише бази агента; базу людини сюди не додавати.
+profiles:
+  unf_agent:
+    description: УНФ, база агента
+    base: '<сервер>\<ім''я бази>'
+    server: true
+    user: '<користувач>'
+    password: ''
+    exe: '<шлях до 1cv8c.exe версії кластера>'
+    version: '<версія кластера>'
+    port: 48111
+    desktop: isolated        # окремий робочий стіл, не заважає людині
+    code_epf: '<корінь репозиторію>\.agents\private\testpilot\Testpilot.epf'
+    wait: 180
