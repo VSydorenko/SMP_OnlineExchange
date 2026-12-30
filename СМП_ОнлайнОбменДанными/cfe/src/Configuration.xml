@@ -86,6 +86,7 @@
 			<CommonModule>ЗапретРедактированияРеквизитовОбъектовПереопределяемый</CommonModule>
 			<CommonModule>СМП_КартыЗначения</CommonModule>
 			<CommonModule>СМП_КартыОписаниеОбъекта</CommonModule>
+			<CommonModule>СМП_КартыПриемника</CommonModule>
 			<CommonModule>СМП_КоннекторHTTP</CommonModule>
 			<CommonModule>СМП_ОбщегоНазначения</CommonModule>
 			<CommonModule>СМП_ОнлайнОбмен</CommonModule>
