@@ -84,6 +84,8 @@
 			<Role>ПолныеПрава</Role>
 			<Role>СМП_СверкаДанныхОбмена</Role>
 			<CommonModule>ЗапретРедактированияРеквизитовОбъектовПереопределяемый</CommonModule>
+			<CommonModule>СМП_КартыЗначения</CommonModule>
+			<CommonModule>СМП_КартыОписаниеОбъекта</CommonModule>
 			<CommonModule>СМП_КоннекторHTTP</CommonModule>
 			<CommonModule>СМП_ОбщегоНазначения</CommonModule>
 			<CommonModule>СМП_ОнлайнОбмен</CommonModule>
