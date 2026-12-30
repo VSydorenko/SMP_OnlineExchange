@@ -3,7 +3,7 @@
 # тут — лише truth кожного джерела й те, чого Unica не знає.
 version: 1
 product: OnlineExchange
-mainBranch: master
+mainBranch: main
 
 workspaces:
   - path: СМП_ОнлайнОбменДанными     # тека = ім'я розширення в 1С (кирилиця — прийнятий ризик, follow-ups §10)

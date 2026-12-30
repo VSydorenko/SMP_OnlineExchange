@@ -3,7 +3,7 @@
     "version": "2.0.42"
   },
   "pr": {
-    "base": "master",
+    "base": "main",
     "mergeMethod": "merge"
   },
   "workspace": {
