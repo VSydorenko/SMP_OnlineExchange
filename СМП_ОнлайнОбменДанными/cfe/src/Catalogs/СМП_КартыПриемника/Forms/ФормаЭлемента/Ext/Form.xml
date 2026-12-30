@@ -220,6 +220,7 @@
 										</v8:item>
 									</Title>
 									<ReadOnly>true</ReadOnly>
+									<Width>20</Width>
 									<ContextMenu name="РеквизитыШапкиПредставлениеКонтекстноеМеню" id="38"/>
 									<ExtendedTooltip name="РеквизитыШапкиПредставлениеРасширеннаяПодсказка" id="39"/>
 								</InputField>
@@ -236,6 +237,7 @@
 										</v8:item>
 									</Title>
 									<ReadOnly>true</ReadOnly>
+									<Width>12</Width>
 									<ContextMenu name="РеквизитыШапкиТипПредставлениеКонтекстноеМеню" id="41"/>
 									<ExtendedTooltip name="РеквизитыШапкиТипПредставлениеРасширеннаяПодсказка" id="42"/>
 								</InputField>
@@ -252,6 +254,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<TitleHeight>2</TitleHeight>
 									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РеквизитыШапкиПриниматьКонтекстноеМеню" id="44"/>
 									<ExtendedTooltip name="РеквизитыШапкиПриниматьРасширеннаяПодсказка" id="45"/>
@@ -291,6 +294,7 @@
 											<v8:content>Якщо не передано</v8:content>
 										</v8:item>
 									</Title>
+									<Width>12</Width>
 									<ContextMenu name="РеквизитыШапкиСпособКонтекстноеМеню" id="50"/>
 									<ExtendedTooltip name="РеквизитыШапкиСпособРасширеннаяПодсказка" id="51"/>
 									<Events>
@@ -309,6 +313,7 @@
 											<v8:content>Що саме</v8:content>
 										</v8:item>
 									</Title>
+									<Width>19</Width>
 									<ContextMenu name="РеквизитыШапкиЧтоИменноКонтекстноеМеню" id="53"/>
 									<ExtendedTooltip name="РеквизитыШапкиЧтоИменноРасширеннаяПодсказка" id="54"/>
 									<Events>
@@ -329,6 +334,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<TitleHeight>2</TitleHeight>
 									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РеквизитыШапкиНеМенятьЗаполненноеКонтекстноеМеню" id="56"/>
 									<ExtendedTooltip name="РеквизитыШапкиНеМенятьЗаполненноеРасширеннаяПодсказка" id="57"/>
@@ -631,11 +637,13 @@
 										<InputField name="ДанныеОтправителяТаблица" id="122">
 											<DataPath>СтрокиДанныхОтправителя.Таблица</DataPath>
 											<DropListButton>true</DropListButton>
+											<Width>14</Width>
 											<ContextMenu name="ДанныеОтправителяТаблицаКонтекстноеМеню" id="123"/>
 											<ExtendedTooltip name="ДанныеОтправителяТаблицаРасширеннаяПодсказка" id="124"/>
 										</InputField>
 										<InputField name="ДанныеОтправителяПоле" id="125">
 											<DataPath>СтрокиДанныхОтправителя.Поле</DataPath>
+											<Width>14</Width>
 											<ContextMenu name="ДанныеОтправителяПолеКонтекстноеМеню" id="126"/>
 											<ExtendedTooltip name="ДанныеОтправителяПолеРасширеннаяПодсказка" id="127"/>
 										</InputField>
@@ -928,6 +936,7 @@
 										</v8:item>
 									</Title>
 									<ReadOnly>true</ReadOnly>
+									<Width>20</Width>
 									<ContextMenu name="РеквизитыТаблицыПредставлениеКонтекстноеМеню" id="193"/>
 									<ExtendedTooltip name="РеквизитыТаблицыПредставлениеРасширеннаяПодсказка" id="194"/>
 								</InputField>
@@ -944,6 +953,7 @@
 										</v8:item>
 									</Title>
 									<ReadOnly>true</ReadOnly>
+									<Width>12</Width>
 									<ContextMenu name="РеквизитыТаблицыТипПредставлениеКонтекстноеМеню" id="196"/>
 									<ExtendedTooltip name="РеквизитыТаблицыТипПредставлениеРасширеннаяПодсказка" id="197"/>
 								</InputField>
@@ -960,6 +970,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<TitleHeight>2</TitleHeight>
 									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РеквизитыТаблицыПриниматьКонтекстноеМеню" id="199"/>
 									<ExtendedTooltip name="РеквизитыТаблицыПриниматьРасширеннаяПодсказка" id="200"/>
@@ -999,6 +1010,7 @@
 											<v8:content>Якщо не передано</v8:content>
 										</v8:item>
 									</Title>
+									<Width>12</Width>
 									<ContextMenu name="РеквизитыТаблицыСпособКонтекстноеМеню" id="205"/>
 									<ExtendedTooltip name="РеквизитыТаблицыСпособРасширеннаяПодсказка" id="206"/>
 									<Events>
@@ -1017,6 +1029,7 @@
 											<v8:content>Що саме</v8:content>
 										</v8:item>
 									</Title>
+									<Width>19</Width>
 									<ContextMenu name="РеквизитыТаблицыЧтоИменноКонтекстноеМеню" id="208"/>
 									<ExtendedTooltip name="РеквизитыТаблицыЧтоИменноРасширеннаяПодсказка" id="209"/>
 									<Events>
@@ -1037,6 +1050,7 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
+									<TitleHeight>2</TitleHeight>
 									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РеквизитыТаблицыНеМенятьЗаполненноеКонтекстноеМеню" id="211"/>
 									<ExtendedTooltip name="РеквизитыТаблицыНеМенятьЗаполненноеРасширеннаяПодсказка" id="212"/>

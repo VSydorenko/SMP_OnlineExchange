@@ -8,6 +8,10 @@
 					<v8:lang>ru</v8:lang>
 					<v8:content>simplyExchange</v8:content>
 				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>simplyExchange</v8:content>
+				</v8:item>
 			</Synonym>
 			<Comment/>
 			<IncludeHelpInContents>true</IncludeHelpInContents>
@@ -17,6 +21,10 @@
 				<v8:item>
 					<v8:lang>ru</v8:lang>
 					<v8:content>Настройка онлайн обменов данными между текущей базой данных и другими системами (1С и не только)</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Налаштування онлайн-обмінів даними між поточною базою даних та іншими системами (1С і не тільки)</v8:content>
 				</v8:item>
 			</Explanation>
 			<Picture>
@@ -33,6 +41,7 @@
 			<Subsystem>НастройкаКонвертации</Subsystem>
 			<Subsystem>РедакторКода</Subsystem>
 			<Subsystem>УправлениеОчередями</Subsystem>
+			<Subsystem>СМП_Обмен4</Subsystem>
 		</ChildObjects>
 	</Subsystem>
 </MetaDataObject>
