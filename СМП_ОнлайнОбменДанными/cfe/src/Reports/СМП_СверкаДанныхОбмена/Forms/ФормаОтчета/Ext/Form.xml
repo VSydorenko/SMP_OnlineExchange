@@ -178,15 +178,6 @@
 				<Field>Отчет.УчетнаяЗапись</Field>
 			</Save>
 		</Attribute>
-		<Attribute name="АдресРасшифровки" id="31">
-			<Type>
-				<v8:Type>xs:string</v8:Type>
-				<v8:StringQualifiers>
-					<v8:Length>0</v8:Length>
-					<v8:AllowedLength>Variable</v8:AllowedLength>
-				</v8:StringQualifiers>
-			</Type>
-		</Attribute>
 		<Attribute name="Результат" id="32">
 			<Title>
 				<v8:item>
