@@ -7,6 +7,7 @@
 		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
 		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
 		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
+		<Event name="AfterWriteAtServer">ПослеЗаписиНаСервере</Event>
 	</Events>
 	<ChildItems>
 		<UsualGroup name="ГруппаШапка" id="1">
@@ -254,7 +255,6 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
-									<TitleHeight>2</TitleHeight>
 									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РеквизитыШапкиПриниматьКонтекстноеМеню" id="44"/>
 									<ExtendedTooltip name="РеквизитыШапкиПриниматьРасширеннаяПодсказка" id="45"/>
@@ -334,7 +334,6 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
-									<TitleHeight>2</TitleHeight>
 									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РеквизитыШапкиНеМенятьЗаполненноеКонтекстноеМеню" id="56"/>
 									<ExtendedTooltip name="РеквизитыШапкиНеМенятьЗаполненноеРасширеннаяПодсказка" id="57"/>
@@ -874,7 +873,15 @@
 							<DataPath>СтрокиРеквизитов</DataPath>
 							<RowFilter xsi:nil="true"/>
 							<ContextMenu name="РеквизитыТаблицыКонтекстноеМеню" id="150"/>
-							<AutoCommandBar name="РеквизитыТаблицыКоманднаяПанель" id="151"/>
+							<AutoCommandBar name="РеквизитыТаблицыКоманднаяПанель" id="151">
+								<ChildItems>
+									<Button name="РеквизитыТаблицыВключитьОбязательные" id="324">
+										<Type>CommandBarButton</Type>
+										<CommandName>Form.Command.ВключитьОбязательные</CommandName>
+										<ExtendedTooltip name="РеквизитыТаблицыВключитьОбязательныеРасширеннаяПодсказка" id="325"/>
+									</Button>
+								</ChildItems>
+							</AutoCommandBar>
 							<ExtendedTooltip name="РеквизитыТаблицыРасширеннаяПодсказка" id="152"/>
 							<SearchStringAddition name="РеквизитыТаблицыСтрокаПоиска" id="153">
 								<AdditionSource>
@@ -970,7 +977,6 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
-									<TitleHeight>2</TitleHeight>
 									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РеквизитыТаблицыПриниматьКонтекстноеМеню" id="199"/>
 									<ExtendedTooltip name="РеквизитыТаблицыПриниматьРасширеннаяПодсказка" id="200"/>
@@ -1050,7 +1056,6 @@
 										</v8:item>
 									</Title>
 									<TitleLocation>Right</TitleLocation>
-									<TitleHeight>2</TitleHeight>
 									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РеквизитыТаблицыНеМенятьЗаполненноеКонтекстноеМеню" id="211"/>
 									<ExtendedTooltip name="РеквизитыТаблицыНеМенятьЗаполненноеРасширеннаяПодсказка" id="212"/>
@@ -1927,6 +1932,11 @@
 						</v8:NumberQualifiers>
 					</Type>
 				</Column>
+				<Column name="ДляЭлемента" id="41">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
 			</Columns>
 		</Attribute>
 		<Attribute name="СтрокиПоиска" id="5">
@@ -2326,6 +2336,20 @@
 						<v8:Type>xs:boolean</v8:Type>
 					</Type>
 				</Column>
+				<Column name="ИсходныеПоля" id="6">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ИсходноеНеИскатьСПустым" id="7">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
 			</Columns>
 		</Attribute>
 		<Attribute name="СтрокиПолейПопытки" id="43">
@@ -2522,11 +2546,11 @@
 			<ToolTip>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Включить все реквизиты, заполнения которых требует конфигурация, как принимаемые и обязательные</v8:content>
+					<v8:content>Включить все реквизиты, заполнения которых требует конфигурация, как принимаемые от отправителя и обязательные</v8:content>
 				</v8:item>
 				<v8:item>
 					<v8:lang>uk</v8:lang>
-					<v8:content>Увімкнути всі реквізити, заповнення яких вимагає конфігурація, як прийняті й обов'язкові</v8:content>
+					<v8:content>Увімкнути всі реквізити, заповнення яких вимагає конфігурація, як такі, що приймаються від відправника, й обов'язкові</v8:content>
 				</v8:item>
 			</ToolTip>
 			<Action>ВключитьОбязательные</Action>
