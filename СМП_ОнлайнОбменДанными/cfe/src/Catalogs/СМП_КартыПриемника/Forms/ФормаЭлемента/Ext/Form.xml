@@ -124,6 +124,7 @@
 					<Events>
 						<Event name="OnChange">КлючевоеЗначениеПриИзменении</Event>
 						<Event name="StartChoice">КлючевоеЗначениеНачалоВыбора</Event>
+						<Event name="Clearing">КлючевоеЗначениеОчистка</Event>
 					</Events>
 				</InputField>
 				<InputField name="Наименование" id="8">
@@ -155,6 +156,9 @@
 					</Title>
 					<ContextMenu name="ВладелецКонтекстноеМеню" id="12"/>
 					<ExtendedTooltip name="ВладелецРасширеннаяПодсказка" id="13"/>
+					<Events>
+						<Event name="OnChange">ВладелецПриИзменении</Event>
+					</Events>
 				</InputField>
 			</ChildItems>
 		</UsualGroup>
