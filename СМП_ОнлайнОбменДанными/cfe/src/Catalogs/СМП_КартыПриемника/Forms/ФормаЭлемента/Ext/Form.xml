@@ -207,6 +207,9 @@
 									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РеквизитыШапкиИспользоватьКонтекстноеМеню" id="35"/>
 									<ExtendedTooltip name="РеквизитыШапкиИспользоватьРасширеннаяПодсказка" id="36"/>
+									<Events>
+										<Event name="OnChange">РеквизитыИспользоватьПриИзменении</Event>
+									</Events>
 								</CheckBoxField>
 								<InputField name="РеквизитыШапкиПредставление" id="37">
 									<DataPath>СтрокиРеквизитов.Представление</DataPath>
@@ -225,80 +228,22 @@
 									<ContextMenu name="РеквизитыШапкиПредставлениеКонтекстноеМеню" id="38"/>
 									<ExtendedTooltip name="РеквизитыШапкиПредставлениеРасширеннаяПодсказка" id="39"/>
 								</InputField>
-								<InputField name="РеквизитыШапкиТипПредставление" id="40">
-									<DataPath>СтрокиРеквизитов.ТипПредставление</DataPath>
+								<InputField name="РеквизитыШапкиОткудаБрать" id="326">
+									<DataPath>СтрокиРеквизитов.ОткудаБрать</DataPath>
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Тип</v8:content>
+											<v8:content>Откуда брать</v8:content>
 										</v8:item>
 										<v8:item>
 											<v8:lang>uk</v8:lang>
-											<v8:content>Тип</v8:content>
+											<v8:content>Звідки брати</v8:content>
 										</v8:item>
 									</Title>
-									<ReadOnly>true</ReadOnly>
-									<Width>12</Width>
-									<ContextMenu name="РеквизитыШапкиТипПредставлениеКонтекстноеМеню" id="41"/>
-									<ExtendedTooltip name="РеквизитыШапкиТипПредставлениеРасширеннаяПодсказка" id="42"/>
-								</InputField>
-								<CheckBoxField name="РеквизитыШапкиПринимать" id="43">
-									<DataPath>СтрокиРеквизитов.Принимать</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Принимать от отправителя</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>uk</v8:lang>
-											<v8:content>Приймати від відправника</v8:content>
-										</v8:item>
-									</Title>
-									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
-									<ContextMenu name="РеквизитыШапкиПриниматьКонтекстноеМеню" id="44"/>
-									<ExtendedTooltip name="РеквизитыШапкиПриниматьРасширеннаяПодсказка" id="45"/>
+									<ContextMenu name="РеквизитыШапкиОткудаБратьКонтекстноеМеню" id="327"/>
+									<ExtendedTooltip name="РеквизитыШапкиОткудаБратьРасширеннаяПодсказка" id="328"/>
 									<Events>
-										<Event name="OnChange">РеквизитыПриниматьПриИзменении</Event>
-									</Events>
-								</CheckBoxField>
-								<CheckBoxField name="РеквизитыШапкиОбязательно" id="46">
-									<DataPath>СтрокиРеквизитов.Обязательно</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Обязательно</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>uk</v8:lang>
-											<v8:content>Обов'язково</v8:content>
-										</v8:item>
-									</Title>
-									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
-									<ContextMenu name="РеквизитыШапкиОбязательноКонтекстноеМеню" id="47"/>
-									<ExtendedTooltip name="РеквизитыШапкиОбязательноРасширеннаяПодсказка" id="48"/>
-									<Events>
-										<Event name="OnChange">РеквизитыОбязательноПриИзменении</Event>
-									</Events>
-								</CheckBoxField>
-								<InputField name="РеквизитыШапкиСпособ" id="49">
-									<DataPath>СтрокиРеквизитов.Способ</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Если не передано</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>uk</v8:lang>
-											<v8:content>Якщо не передано</v8:content>
-										</v8:item>
-									</Title>
-									<Width>12</Width>
-									<ContextMenu name="РеквизитыШапкиСпособКонтекстноеМеню" id="50"/>
-									<ExtendedTooltip name="РеквизитыШапкиСпособРасширеннаяПодсказка" id="51"/>
-									<Events>
-										<Event name="OnChange">РеквизитыСпособПриИзменении</Event>
+										<Event name="OnChange">РеквизитыОткудаБратьПриИзменении</Event>
 									</Events>
 								</InputField>
 								<InputField name="РеквизитыШапкиЧтоИменно" id="52">
@@ -306,11 +251,11 @@
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Что именно</v8:content>
+											<v8:content>Чем заполнить</v8:content>
 										</v8:item>
 										<v8:item>
 											<v8:lang>uk</v8:lang>
-											<v8:content>Що саме</v8:content>
+											<v8:content>Чим заповнити</v8:content>
 										</v8:item>
 									</Title>
 									<Width>19</Width>
@@ -321,26 +266,6 @@
 										<Event name="StartChoice">РеквизитыЧтоИменноНачалоВыбора</Event>
 									</Events>
 								</InputField>
-								<CheckBoxField name="РеквизитыШапкиНеМенятьЗаполненное" id="55">
-									<DataPath>СтрокиРеквизитов.НеМенятьЗаполненное</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Не изменять заполненное</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>uk</v8:lang>
-											<v8:content>Не міняти заповнене</v8:content>
-										</v8:item>
-									</Title>
-									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
-									<ContextMenu name="РеквизитыШапкиНеМенятьЗаполненноеКонтекстноеМеню" id="56"/>
-									<ExtendedTooltip name="РеквизитыШапкиНеМенятьЗаполненноеРасширеннаяПодсказка" id="57"/>
-									<Events>
-										<Event name="OnChange">РеквизитыНеМенятьЗаполненноеПриИзменении</Event>
-									</Events>
-								</CheckBoxField>
 							</ChildItems>
 						</Table>
 						<UsualGroup name="ГруппаНастройкиРеквизита" id="32">
@@ -359,6 +284,76 @@
 							<ShowTitle>true</ShowTitle>
 							<ExtendedTooltip name="ГруппаНастройкиРеквизитаРасширеннаяПодсказка" id="33"/>
 							<ChildItems>
+								<InputField name="ТипРеквизита" id="329">
+									<DataPath>Items.РеквизитыШапки.CurrentData.ТипПредставление</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Тип</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Тип</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ТипРеквизитаКонтекстноеМеню" id="330"/>
+									<ExtendedTooltip name="ТипРеквизитаРасширеннаяПодсказка" id="331"/>
+								</InputField>
+								<InputField name="Способ" id="332">
+									<DataPath>Items.РеквизитыШапки.CurrentData.Способ</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Как заполнить</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Як заповнити</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="СпособКонтекстноеМеню" id="333"/>
+									<ExtendedTooltip name="СпособРасширеннаяПодсказка" id="334"/>
+									<Events>
+										<Event name="OnChange">РеквизитыСпособПриИзменении</Event>
+									</Events>
+								</InputField>
+								<CheckBoxField name="НеМенятьЗаполненное" id="335">
+									<DataPath>Items.РеквизитыШапки.CurrentData.НеМенятьЗаполненное</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Не изменять заполненное</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Не міняти заповнене</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="НеМенятьЗаполненноеКонтекстноеМеню" id="336"/>
+									<ExtendedTooltip name="НеМенятьЗаполненноеРасширеннаяПодсказка" id="337"/>
+									<Events>
+										<Event name="OnChange">РеквизитыНеМенятьЗаполненноеПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<LabelDecoration name="ПояснениеНастройки" id="338">
+									<Visible>false</Visible>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Пояснение</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Пояснення</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ПояснениеНастройкиКонтекстноеМеню" id="339"/>
+									<ExtendedTooltip name="ПояснениеНастройкиРасширеннаяПодсказка" id="340"/>
+								</LabelDecoration>
 								<UsualGroup name="ГруппаПолеМетода" id="60">
 									<Title>
 										<v8:item>
@@ -545,11 +540,11 @@
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Чем заполнить</v8:content>
+															<v8:content>Как заполнить</v8:content>
 														</v8:item>
 														<v8:item>
 															<v8:lang>uk</v8:lang>
-															<v8:content>Чим заповнити</v8:content>
+															<v8:content>Як заповнити</v8:content>
 														</v8:item>
 													</Title>
 													<ContextMenu name="ПоляПоискаСпособКонтекстноеМеню" id="93"/>
@@ -563,11 +558,11 @@
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Что именно</v8:content>
+															<v8:content>Чем заполнить</v8:content>
 														</v8:item>
 														<v8:item>
 															<v8:lang>uk</v8:lang>
-															<v8:content>Що саме</v8:content>
+															<v8:content>Чим заповнити</v8:content>
 														</v8:item>
 													</Title>
 													<ContextMenu name="ПоляПоискаЧтоИменноКонтекстноеМеню" id="96"/>
@@ -929,6 +924,9 @@
 									<CheckBoxType>Auto</CheckBoxType>
 									<ContextMenu name="РеквизитыТаблицыИспользоватьКонтекстноеМеню" id="190"/>
 									<ExtendedTooltip name="РеквизитыТаблицыИспользоватьРасширеннаяПодсказка" id="191"/>
+									<Events>
+										<Event name="OnChange">РеквизитыИспользоватьПриИзменении</Event>
+									</Events>
 								</CheckBoxField>
 								<InputField name="РеквизитыТаблицыПредставление" id="192">
 									<DataPath>СтрокиРеквизитов.Представление</DataPath>
@@ -947,80 +945,22 @@
 									<ContextMenu name="РеквизитыТаблицыПредставлениеКонтекстноеМеню" id="193"/>
 									<ExtendedTooltip name="РеквизитыТаблицыПредставлениеРасширеннаяПодсказка" id="194"/>
 								</InputField>
-								<InputField name="РеквизитыТаблицыТипПредставление" id="195">
-									<DataPath>СтрокиРеквизитов.ТипПредставление</DataPath>
+								<InputField name="РеквизитыТаблицыОткудаБрать" id="341">
+									<DataPath>СтрокиРеквизитов.ОткудаБрать</DataPath>
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Тип</v8:content>
+											<v8:content>Откуда брать</v8:content>
 										</v8:item>
 										<v8:item>
 											<v8:lang>uk</v8:lang>
-											<v8:content>Тип</v8:content>
+											<v8:content>Звідки брати</v8:content>
 										</v8:item>
 									</Title>
-									<ReadOnly>true</ReadOnly>
-									<Width>12</Width>
-									<ContextMenu name="РеквизитыТаблицыТипПредставлениеКонтекстноеМеню" id="196"/>
-									<ExtendedTooltip name="РеквизитыТаблицыТипПредставлениеРасширеннаяПодсказка" id="197"/>
-								</InputField>
-								<CheckBoxField name="РеквизитыТаблицыПринимать" id="198">
-									<DataPath>СтрокиРеквизитов.Принимать</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Принимать от отправителя</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>uk</v8:lang>
-											<v8:content>Приймати від відправника</v8:content>
-										</v8:item>
-									</Title>
-									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
-									<ContextMenu name="РеквизитыТаблицыПриниматьКонтекстноеМеню" id="199"/>
-									<ExtendedTooltip name="РеквизитыТаблицыПриниматьРасширеннаяПодсказка" id="200"/>
+									<ContextMenu name="РеквизитыТаблицыОткудаБратьКонтекстноеМеню" id="342"/>
+									<ExtendedTooltip name="РеквизитыТаблицыОткудаБратьРасширеннаяПодсказка" id="343"/>
 									<Events>
-										<Event name="OnChange">РеквизитыПриниматьПриИзменении</Event>
-									</Events>
-								</CheckBoxField>
-								<CheckBoxField name="РеквизитыТаблицыОбязательно" id="201">
-									<DataPath>СтрокиРеквизитов.Обязательно</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Обязательно</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>uk</v8:lang>
-											<v8:content>Обов'язково</v8:content>
-										</v8:item>
-									</Title>
-									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
-									<ContextMenu name="РеквизитыТаблицыОбязательноКонтекстноеМеню" id="202"/>
-									<ExtendedTooltip name="РеквизитыТаблицыОбязательноРасширеннаяПодсказка" id="203"/>
-									<Events>
-										<Event name="OnChange">РеквизитыОбязательноПриИзменении</Event>
-									</Events>
-								</CheckBoxField>
-								<InputField name="РеквизитыТаблицыСпособ" id="204">
-									<DataPath>СтрокиРеквизитов.Способ</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Если не передано</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>uk</v8:lang>
-											<v8:content>Якщо не передано</v8:content>
-										</v8:item>
-									</Title>
-									<Width>12</Width>
-									<ContextMenu name="РеквизитыТаблицыСпособКонтекстноеМеню" id="205"/>
-									<ExtendedTooltip name="РеквизитыТаблицыСпособРасширеннаяПодсказка" id="206"/>
-									<Events>
-										<Event name="OnChange">РеквизитыСпособПриИзменении</Event>
+										<Event name="OnChange">РеквизитыОткудаБратьПриИзменении</Event>
 									</Events>
 								</InputField>
 								<InputField name="РеквизитыТаблицыЧтоИменно" id="207">
@@ -1028,11 +968,11 @@
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Что именно</v8:content>
+											<v8:content>Чем заполнить</v8:content>
 										</v8:item>
 										<v8:item>
 											<v8:lang>uk</v8:lang>
-											<v8:content>Що саме</v8:content>
+											<v8:content>Чим заповнити</v8:content>
 										</v8:item>
 									</Title>
 									<Width>19</Width>
@@ -1043,26 +983,6 @@
 										<Event name="StartChoice">РеквизитыЧтоИменноНачалоВыбора</Event>
 									</Events>
 								</InputField>
-								<CheckBoxField name="РеквизитыТаблицыНеМенятьЗаполненное" id="210">
-									<DataPath>СтрокиРеквизитов.НеМенятьЗаполненное</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Не изменять заполненное</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>uk</v8:lang>
-											<v8:content>Не міняти заповнене</v8:content>
-										</v8:item>
-									</Title>
-									<TitleLocation>Right</TitleLocation>
-									<CheckBoxType>Auto</CheckBoxType>
-									<ContextMenu name="РеквизитыТаблицыНеМенятьЗаполненноеКонтекстноеМеню" id="211"/>
-									<ExtendedTooltip name="РеквизитыТаблицыНеМенятьЗаполненноеРасширеннаяПодсказка" id="212"/>
-									<Events>
-										<Event name="OnChange">РеквизитыНеМенятьЗаполненноеПриИзменении</Event>
-									</Events>
-								</CheckBoxField>
 							</ChildItems>
 						</Table>
 						<UsualGroup name="ГруппаНастройкиРеквизитаТаблицы" id="162">
@@ -1081,6 +1001,76 @@
 							<ShowTitle>true</ShowTitle>
 							<ExtendedTooltip name="ГруппаНастройкиРеквизитаТаблицыРасширеннаяПодсказка" id="163"/>
 							<ChildItems>
+								<InputField name="ТипРеквизитаТаблицы" id="344">
+									<DataPath>Items.РеквизитыТаблицы.CurrentData.ТипПредставление</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Тип</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Тип</v8:content>
+										</v8:item>
+									</Title>
+									<ReadOnly>true</ReadOnly>
+									<ContextMenu name="ТипРеквизитаТаблицыКонтекстноеМеню" id="345"/>
+									<ExtendedTooltip name="ТипРеквизитаТаблицыРасширеннаяПодсказка" id="346"/>
+								</InputField>
+								<InputField name="СпособТаблицы" id="347">
+									<DataPath>Items.РеквизитыТаблицы.CurrentData.Способ</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Как заполнить</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Як заповнити</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="СпособТаблицыКонтекстноеМеню" id="348"/>
+									<ExtendedTooltip name="СпособТаблицыРасширеннаяПодсказка" id="349"/>
+									<Events>
+										<Event name="OnChange">РеквизитыСпособПриИзменении</Event>
+									</Events>
+								</InputField>
+								<CheckBoxField name="НеМенятьЗаполненноеТаблицы" id="350">
+									<DataPath>Items.РеквизитыТаблицы.CurrentData.НеМенятьЗаполненное</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Не изменять заполненное</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Не міняти заповнене</v8:content>
+										</v8:item>
+									</Title>
+									<TitleLocation>Right</TitleLocation>
+									<CheckBoxType>Auto</CheckBoxType>
+									<ContextMenu name="НеМенятьЗаполненноеТаблицыКонтекстноеМеню" id="351"/>
+									<ExtendedTooltip name="НеМенятьЗаполненноеТаблицыРасширеннаяПодсказка" id="352"/>
+									<Events>
+										<Event name="OnChange">РеквизитыНеМенятьЗаполненноеПриИзменении</Event>
+									</Events>
+								</CheckBoxField>
+								<LabelDecoration name="ПояснениеНастройкиТаблицы" id="353">
+									<Visible>false</Visible>
+									<AutoMaxWidth>false</AutoMaxWidth>
+									<Title formatted="false">
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Пояснение</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Пояснення</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ПояснениеНастройкиТаблицыКонтекстноеМеню" id="354"/>
+									<ExtendedTooltip name="ПояснениеНастройкиТаблицыРасширеннаяПодсказка" id="355"/>
+								</LabelDecoration>
 								<UsualGroup name="ГруппаПолеМетодаТаблицы" id="213">
 									<Title>
 										<v8:item>
@@ -1267,11 +1257,11 @@
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Чем заполнить</v8:content>
+															<v8:content>Как заполнить</v8:content>
 														</v8:item>
 														<v8:item>
 															<v8:lang>uk</v8:lang>
-															<v8:content>Чим заповнити</v8:content>
+															<v8:content>Як заповнити</v8:content>
 														</v8:item>
 													</Title>
 													<ContextMenu name="ПоляПоискаТаблицыСпособКонтекстноеМеню" id="246"/>
@@ -1285,11 +1275,11 @@
 													<Title>
 														<v8:item>
 															<v8:lang>ru</v8:lang>
-															<v8:content>Что именно</v8:content>
+															<v8:content>Чем заполнить</v8:content>
 														</v8:item>
 														<v8:item>
 															<v8:lang>uk</v8:lang>
-															<v8:content>Що саме</v8:content>
+															<v8:content>Чим заповнити</v8:content>
 														</v8:item>
 													</Title>
 													<ContextMenu name="ПоляПоискаТаблицыЧтоИменноКонтекстноеМеню" id="249"/>
@@ -1808,11 +1798,11 @@
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Что именно</v8:content>
+							<v8:content>Чем заполнить</v8:content>
 						</v8:item>
 						<v8:item>
 							<v8:lang>uk</v8:lang>
-							<v8:content>Що саме</v8:content>
+							<v8:content>Чим заповнити</v8:content>
 						</v8:item>
 					</Title>
 					<Type/>
@@ -1937,6 +1927,35 @@
 						<v8:Type>xs:boolean</v8:Type>
 					</Type>
 				</Column>
+				<Column name="ОткудаБрать" id="42">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Откуда брать</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Звідки брати</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>20</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ПрежнийСпособ" id="43">
+					<Type>
+						<v8:Type>cfg:EnumRef.СМП_СпособыЗаполнения</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПрежнееНеМенять" id="44">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
 			</Columns>
 		</Attribute>
 		<Attribute name="СтрокиПоиска" id="5">
@@ -2001,11 +2020,11 @@
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Что именно</v8:content>
+							<v8:content>Чем заполнить</v8:content>
 						</v8:item>
 						<v8:item>
 							<v8:lang>uk</v8:lang>
-							<v8:content>Що саме</v8:content>
+							<v8:content>Чим заповнити</v8:content>
 						</v8:item>
 					</Title>
 					<Type/>
