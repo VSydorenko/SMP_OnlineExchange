@@ -127,6 +127,21 @@
 					<Group>Vertical</Group>
 					<ExtendedTooltip name="СтраницаРеквизитыРасширеннаяПодсказка" id="15"/>
 					<ChildItems>
+						<LabelDecoration name="ПодсказкаШаги" id="356">
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<Title formatted="false">
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Три шага</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Три кроки</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ПодсказкаШагиКонтекстноеМеню" id="357"/>
+							<ExtendedTooltip name="ПодсказкаШагиРасширеннаяПодсказка" id="358"/>
+						</LabelDecoration>
 						<CheckBoxField name="ТолькоИспользованные" id="16">
 							<DataPath>ТолькоИспользованные</DataPath>
 							<Title>
@@ -302,6 +317,7 @@
 								</InputField>
 								<InputField name="Способ" id="332">
 									<DataPath>Items.РеквизитыШапки.CurrentData.Способ</DataPath>
+									<Visible>false</Visible>
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -320,6 +336,7 @@
 								</InputField>
 								<CheckBoxField name="НеМенятьЗаполненное" id="335">
 									<DataPath>Items.РеквизитыШапки.CurrentData.НеМенятьЗаполненное</DataPath>
+									<Visible>false</Visible>
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -368,6 +385,7 @@
 									<Group>Horizontal</Group>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
+									<Visible>false</Visible>
 									<ExtendedTooltip name="ГруппаПолеМетодаРасширеннаяПодсказка" id="61"/>
 									<ChildItems>
 										<InputField name="Поле" id="67">
@@ -590,6 +608,8 @@
 								</v8:item>
 							</Title>
 							<Group>Vertical</Group>
+							<Behavior>Collapsible</Behavior>
+							<Collapsed>true</Collapsed>
 							<Representation>NormalSeparation</Representation>
 							<ShowTitle>true</ShowTitle>
 							<ExtendedTooltip name="ГруппаДанныеОтправителяРасширеннаяПодсказка" id="108"/>
@@ -760,8 +780,7 @@
 							<ShowTitle>false</ShowTitle>
 							<ExtendedTooltip name="ГруппаНастройкиИсточникаРасширеннаяПодсказка" id="148"/>
 							<ChildItems>
-								<InputField name="ИсточникСтрок" id="173">
-									<DataPath>Items.СписокИсточников.CurrentData.ИсточникСтрок</DataPath>
+								<UsualGroup name="ГруппаИсточникСтроки" id="359">
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -772,96 +791,133 @@
 											<v8:content>Звідки рядки</v8:content>
 										</v8:item>
 									</Title>
-									<ContextMenu name="ИсточникСтрокКонтекстноеМеню" id="174"/>
-									<ExtendedTooltip name="ИсточникСтрокРасширеннаяПодсказка" id="175"/>
-									<Events>
-										<Event name="OnChange">ИсточникСтрокПриИзменении</Event>
-									</Events>
-								</InputField>
-								<InputField name="ТаблицаМетода" id="176">
-									<DataPath>Items.СписокИсточников.CurrentData.ТаблицаМетода</DataPath>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаИсточникСтрокиРасширеннаяПодсказка" id="360"/>
+									<ChildItems>
+										<InputField name="ИсточникСтрок" id="173">
+											<DataPath>Items.СписокИсточников.CurrentData.ИсточникСтрок</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Откуда строки</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uk</v8:lang>
+													<v8:content>Звідки рядки</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ИсточникСтрокКонтекстноеМеню" id="174"/>
+											<ExtendedTooltip name="ИсточникСтрокРасширеннаяПодсказка" id="175"/>
+											<Events>
+												<Event name="OnChange">ИсточникСтрокПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="ТаблицаМетода" id="176">
+											<DataPath>Items.СписокИсточников.CurrentData.ТаблицаМетода</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Таблица метода</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uk</v8:lang>
+													<v8:content>Таблиця методу</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Имя таблицы, под которым отправитель передает строки</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uk</v8:lang>
+													<v8:content>Ім'я таблиці, під яким відправник передає рядки</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ContextMenu name="ТаблицаМетодаКонтекстноеМеню" id="177"/>
+											<ExtendedTooltip name="ТаблицаМетодаРасширеннаяПодсказка" id="178"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаИсточникПовторы" id="361">
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
-											<v8:content>Таблица метода</v8:content>
+											<v8:content>Повторные и ключевые</v8:content>
 										</v8:item>
 										<v8:item>
 											<v8:lang>uk</v8:lang>
-											<v8:content>Таблиця методу</v8:content>
+											<v8:content>Повторні й ключові</v8:content>
 										</v8:item>
 									</Title>
-									<ToolTip>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Имя таблицы, под которым отправитель передает строки</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>uk</v8:lang>
-											<v8:content>Ім'я таблиці, під яким відправник передає рядки</v8:content>
-										</v8:item>
-									</ToolTip>
-									<ContextMenu name="ТаблицаМетодаКонтекстноеМеню" id="177"/>
-									<ExtendedTooltip name="ТаблицаМетодаРасширеннаяПодсказка" id="178"/>
-								</InputField>
-								<InputField name="ЕслиПовторно" id="179">
-									<DataPath>Items.СписокИсточников.CurrentData.ЕслиПовторно</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Если получено повторно</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>uk</v8:lang>
-											<v8:content>Якщо отримано повторно</v8:content>
-										</v8:item>
-									</Title>
-									<ToolTip>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Действует для всех источников таблицы</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>uk</v8:lang>
-											<v8:content>Діє для всіх джерел таблиці</v8:content>
-										</v8:item>
-									</ToolTip>
-									<ContextMenu name="ЕслиПовторноКонтекстноеМеню" id="180"/>
-									<ExtendedTooltip name="ЕслиПовторноРасширеннаяПодсказка" id="181"/>
-									<Events>
-										<Event name="OnChange">ЕслиПовторноПриИзменении</Event>
-									</Events>
-								</InputField>
-								<InputField name="КлючевыеРеквизиты" id="182">
-									<DataPath>Items.СписокИсточников.CurrentData.КлючевыеПредставление</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Ключевые реквизиты</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>uk</v8:lang>
-											<v8:content>Ключові реквізити</v8:content>
-										</v8:item>
-									</Title>
-									<ToolTip>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>По ним сопоставляются строки; действуют для всех источников таблицы</v8:content>
-										</v8:item>
-										<v8:item>
-											<v8:lang>uk</v8:lang>
-											<v8:content>За ними зіставляються рядки; діють для всіх джерел таблиці</v8:content>
-										</v8:item>
-									</ToolTip>
-									<ChoiceButton>true</ChoiceButton>
-									<ClearButton>true</ClearButton>
-									<ContextMenu name="КлючевыеРеквизитыКонтекстноеМеню" id="183"/>
-									<ExtendedTooltip name="КлючевыеРеквизитыРасширеннаяПодсказка" id="184"/>
-									<Events>
-										<Event name="OnChange">КлючевыеРеквизитыПриИзменении</Event>
-										<Event name="StartChoice">КлючевыеРеквизитыНачалоВыбора</Event>
-									</Events>
-								</InputField>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>false</ShowTitle>
+									<ExtendedTooltip name="ГруппаИсточникПовторыРасширеннаяПодсказка" id="362"/>
+									<ChildItems>
+										<InputField name="ЕслиПовторно" id="179">
+											<DataPath>Items.СписокИсточников.CurrentData.ЕслиПовторно</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Если получено повторно</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uk</v8:lang>
+													<v8:content>Якщо отримано повторно</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Действует для всех источников таблицы</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uk</v8:lang>
+													<v8:content>Діє для всіх джерел таблиці</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ContextMenu name="ЕслиПовторноКонтекстноеМеню" id="180"/>
+											<ExtendedTooltip name="ЕслиПовторноРасширеннаяПодсказка" id="181"/>
+											<Events>
+												<Event name="OnChange">ЕслиПовторноПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="КлючевыеРеквизиты" id="182">
+											<DataPath>Items.СписокИсточников.CurrentData.КлючевыеПредставление</DataPath>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Ключевые реквизиты</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uk</v8:lang>
+													<v8:content>Ключові реквізити</v8:content>
+												</v8:item>
+											</Title>
+											<ToolTip>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>По ним сопоставляются строки; действуют для всех источников таблицы</v8:content>
+												</v8:item>
+												<v8:item>
+													<v8:lang>uk</v8:lang>
+													<v8:content>За ними зіставляються рядки; діють для всіх джерел таблиці</v8:content>
+												</v8:item>
+											</ToolTip>
+											<ChoiceButton>true</ChoiceButton>
+											<ClearButton>true</ClearButton>
+											<ContextMenu name="КлючевыеРеквизитыКонтекстноеМеню" id="183"/>
+											<ExtendedTooltip name="КлючевыеРеквизитыРасширеннаяПодсказка" id="184"/>
+											<Events>
+												<Event name="OnChange">КлючевыеРеквизитыПриИзменении</Event>
+												<Event name="StartChoice">КлючевыеРеквизитыНачалоВыбора</Event>
+											</Events>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
 							</ChildItems>
 						</UsualGroup>
 						<Table name="РеквизитыТаблицы" id="149">
@@ -1019,6 +1075,7 @@
 								</InputField>
 								<InputField name="СпособТаблицы" id="347">
 									<DataPath>Items.РеквизитыТаблицы.CurrentData.Способ</DataPath>
+									<Visible>false</Visible>
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -1037,6 +1094,7 @@
 								</InputField>
 								<CheckBoxField name="НеМенятьЗаполненноеТаблицы" id="350">
 									<DataPath>Items.РеквизитыТаблицы.CurrentData.НеМенятьЗаполненное</DataPath>
+									<Visible>false</Visible>
 									<Title>
 										<v8:item>
 											<v8:lang>ru</v8:lang>
@@ -1085,6 +1143,7 @@
 									<Group>Horizontal</Group>
 									<Representation>None</Representation>
 									<ShowTitle>false</ShowTitle>
+									<Visible>false</Visible>
 									<ExtendedTooltip name="ГруппаПолеМетодаТаблицыРасширеннаяПодсказка" id="214"/>
 									<ChildItems>
 										<InputField name="ПолеТаблицы" id="220">
@@ -1311,6 +1370,53 @@
 					<Group>Vertical</Group>
 					<ExtendedTooltip name="СтраницаПоискРасширеннаяПодсказка" id="104"/>
 					<ChildItems>
+						<InputField name="ЕслиНеНайден" id="303">
+							<DataPath>Объект.ЕслиНеНайден</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Если объект не найден</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Якщо об'єкт не знайдено</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ЕслиНеНайденКонтекстноеМеню" id="304"/>
+							<ExtendedTooltip name="ЕслиНеНайденРасширеннаяПодсказка" id="305"/>
+						</InputField>
+						<InputField name="ЕслиНайденоНесколько" id="306">
+							<DataPath>Объект.ЕслиНайденоНесколько</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Если найдено несколько</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Якщо знайдено кілька</v8:content>
+								</v8:item>
+							</Title>
+							<ContextMenu name="ЕслиНайденоНесколькоКонтекстноеМеню" id="307"/>
+							<ExtendedTooltip name="ЕслиНайденоНесколькоРасширеннаяПодсказка" id="308"/>
+						</InputField>
+						<CheckBoxField name="ИскатьСредиПомеченных" id="309">
+							<DataPath>Объект.ИскатьСредиПомеченных</DataPath>
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Искать среди помеченных на удаление</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Шукати серед позначених на вилучення</v8:content>
+								</v8:item>
+							</Title>
+							<TitleLocation>Right</TitleLocation>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ИскатьСредиПомеченныхКонтекстноеМеню" id="310"/>
+							<ExtendedTooltip name="ИскатьСредиПомеченныхРасширеннаяПодсказка" id="311"/>
+						</CheckBoxField>
 						<Table name="ПопыткиПоиска" id="251">
 							<DataPath>СтрокиПопыток</DataPath>
 							<RowFilter xsi:nil="true"/>
@@ -1439,53 +1545,6 @@
 								</Table>
 							</ChildItems>
 						</UsualGroup>
-						<InputField name="ЕслиНеНайден" id="303">
-							<DataPath>Объект.ЕслиНеНайден</DataPath>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Если объект не найден</v8:content>
-								</v8:item>
-								<v8:item>
-									<v8:lang>uk</v8:lang>
-									<v8:content>Якщо об'єкт не знайдено</v8:content>
-								</v8:item>
-							</Title>
-							<ContextMenu name="ЕслиНеНайденКонтекстноеМеню" id="304"/>
-							<ExtendedTooltip name="ЕслиНеНайденРасширеннаяПодсказка" id="305"/>
-						</InputField>
-						<InputField name="ЕслиНайденоНесколько" id="306">
-							<DataPath>Объект.ЕслиНайденоНесколько</DataPath>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Если найдено несколько</v8:content>
-								</v8:item>
-								<v8:item>
-									<v8:lang>uk</v8:lang>
-									<v8:content>Якщо знайдено кілька</v8:content>
-								</v8:item>
-							</Title>
-							<ContextMenu name="ЕслиНайденоНесколькоКонтекстноеМеню" id="307"/>
-							<ExtendedTooltip name="ЕслиНайденоНесколькоРасширеннаяПодсказка" id="308"/>
-						</InputField>
-						<CheckBoxField name="ИскатьСредиПомеченных" id="309">
-							<DataPath>Объект.ИскатьСредиПомеченных</DataPath>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Искать среди помеченных на удаление</v8:content>
-								</v8:item>
-								<v8:item>
-									<v8:lang>uk</v8:lang>
-									<v8:content>Шукати серед позначених на вилучення</v8:content>
-								</v8:item>
-							</Title>
-							<TitleLocation>Right</TitleLocation>
-							<CheckBoxType>Auto</CheckBoxType>
-							<ContextMenu name="ИскатьСредиПомеченныхКонтекстноеМеню" id="310"/>
-							<ExtendedTooltip name="ИскатьСредиПомеченныхРасширеннаяПодсказка" id="311"/>
-						</CheckBoxField>
 					</ChildItems>
 				</Page>
 				<Page name="СтраницаЗапись" id="105">
