@@ -649,12 +649,23 @@
 												<ChildItems>
 													<Button name="УсловияСпособаДобавитьКонтекст" id="379">
 														<Type>CommandBarButton</Type>
-														<CommandName>Form.Item.УсловияСпособа.StandardCommand.Add</CommandName>
+														<CommandName>Form.Command.УсловияДобавить</CommandName>
 														<ExtendedTooltip name="УсловияСпособаДобавитьКонтекстРасширеннаяПодсказка" id="380"/>
 													</Button>
 													<Button name="УсловияСпособаУдалитьКонтекст" id="381">
 														<Type>CommandBarButton</Type>
+														<Representation>Text</Representation>
 														<CommandName>Form.Item.УсловияСпособа.StandardCommand.Delete</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Удалить</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uk</v8:lang>
+																<v8:content>Вилучити</v8:content>
+															</v8:item>
+														</Title>
 														<ExtendedTooltip name="УсловияСпособаУдалитьКонтекстРасширеннаяПодсказка" id="382"/>
 													</Button>
 													<Button name="УсловияСпособаВверхКонтекст" id="383">
@@ -674,12 +685,23 @@
 												<ChildItems>
 													<Button name="УсловияСпособаДобавить" id="388">
 														<Type>CommandBarButton</Type>
-														<CommandName>Form.Item.УсловияСпособа.StandardCommand.Add</CommandName>
+														<CommandName>Form.Command.УсловияДобавить</CommandName>
 														<ExtendedTooltip name="УсловияСпособаДобавитьРасширеннаяПодсказка" id="389"/>
 													</Button>
 													<Button name="УсловияСпособаУдалить" id="390">
 														<Type>CommandBarButton</Type>
+														<Representation>Text</Representation>
 														<CommandName>Form.Item.УсловияСпособа.StandardCommand.Delete</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Удалить</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uk</v8:lang>
+																<v8:content>Вилучити</v8:content>
+															</v8:item>
+														</Title>
 														<ExtendedTooltip name="УсловияСпособаУдалитьРасширеннаяПодсказка" id="391"/>
 													</Button>
 													<Button name="УсловияСпособаВверх" id="392">
@@ -1626,12 +1648,23 @@
 												<ChildItems>
 													<Button name="УсловияСпособаТаблицыДобавитьКонтекст" id="419">
 														<Type>CommandBarButton</Type>
-														<CommandName>Form.Item.УсловияСпособаТаблицы.StandardCommand.Add</CommandName>
+														<CommandName>Form.Command.УсловияДобавить</CommandName>
 														<ExtendedTooltip name="УсловияСпособаТаблицыДобавитьКонтекстРасширеннаяПодсказка" id="420"/>
 													</Button>
 													<Button name="УсловияСпособаТаблицыУдалитьКонтекст" id="421">
 														<Type>CommandBarButton</Type>
+														<Representation>Text</Representation>
 														<CommandName>Form.Item.УсловияСпособаТаблицы.StandardCommand.Delete</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Удалить</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uk</v8:lang>
+																<v8:content>Вилучити</v8:content>
+															</v8:item>
+														</Title>
 														<ExtendedTooltip name="УсловияСпособаТаблицыУдалитьКонтекстРасширеннаяПодсказка" id="422"/>
 													</Button>
 													<Button name="УсловияСпособаТаблицыВверхКонтекст" id="423">
@@ -1651,12 +1684,23 @@
 												<ChildItems>
 													<Button name="УсловияСпособаТаблицыДобавить" id="428">
 														<Type>CommandBarButton</Type>
-														<CommandName>Form.Item.УсловияСпособаТаблицы.StandardCommand.Add</CommandName>
+														<CommandName>Form.Command.УсловияДобавить</CommandName>
 														<ExtendedTooltip name="УсловияСпособаТаблицыДобавитьРасширеннаяПодсказка" id="429"/>
 													</Button>
 													<Button name="УсловияСпособаТаблицыУдалить" id="430">
 														<Type>CommandBarButton</Type>
+														<Representation>Text</Representation>
 														<CommandName>Form.Item.УсловияСпособаТаблицы.StandardCommand.Delete</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Удалить</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uk</v8:lang>
+																<v8:content>Вилучити</v8:content>
+															</v8:item>
+														</Title>
 														<ExtendedTooltip name="УсловияСпособаТаблицыУдалитьРасширеннаяПодсказка" id="431"/>
 													</Button>
 													<Button name="УсловияСпособаТаблицыВверх" id="432">
@@ -2490,6 +2534,11 @@
 					</Type>
 				</Column>
 				<Column name="УсловиеОбязательностиИзменено" id="50">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="УсловияВКарте" id="51">
 					<Type>
 						<v8:Type>xs:boolean</v8:Type>
 					</Type>
@@ -3466,6 +3515,29 @@
 				</v8:item>
 			</ToolTip>
 			<Action>УсловияВниз</Action>
+		</Command>
+		<Command name="УсловияДобавить" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Додати</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить условие перед «иначе»</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Додати умову перед «інакше»</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УсловияДобавить</Action>
 		</Command>
 	</Commands>
 </Form>
