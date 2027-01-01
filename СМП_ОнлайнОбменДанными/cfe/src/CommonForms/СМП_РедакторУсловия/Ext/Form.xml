@@ -10,7 +10,7 @@
 			<v8:content>Умова</v8:content>
 		</v8:item>
 	</Title>
-	<Width>140</Width>
+	<Width>110</Width>
 	<Height>20</Height>
 	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
@@ -294,7 +294,8 @@
 											<v8:content>Поле</v8:content>
 										</v8:item>
 									</Title>
-									<AutoChoiceIncomplete>false</AutoChoiceIncomplete>
+									<Width>35</Width>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<ContextMenu name="ОтборЛевоеЗначениеКонтекстноеМеню" id="45"/>
 									<ExtendedTooltip name="ОтборЛевоеЗначениеРасширеннаяПодсказка" id="46"/>
 									<Events>
@@ -313,6 +314,8 @@
 											<v8:content>Порівняння</v8:content>
 										</v8:item>
 									</Title>
+									<Width>15</Width>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<ContextMenu name="ОтборВидСравненияКонтекстноеМеню" id="48"/>
 									<ExtendedTooltip name="ОтборВидСравненияРасширеннаяПодсказка" id="49"/>
 								</InputField>
@@ -328,6 +331,8 @@
 											<v8:content>Значення</v8:content>
 										</v8:item>
 									</Title>
+									<Width>25</Width>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<ContextMenu name="ОтборПравоеЗначениеКонтекстноеМеню" id="51"/>
 									<ExtendedTooltip name="ОтборПравоеЗначениеРасширеннаяПодсказка" id="52"/>
 									<Events>
@@ -346,6 +351,7 @@
 											<v8:content>Дата</v8:content>
 										</v8:item>
 									</Title>
+									<Width>15</Width>
 									<ContextMenu name="ОтборДатаКонтекстноеМеню" id="54"/>
 									<ExtendedTooltip name="ОтборДатаРасширеннаяПодсказка" id="55"/>
 								</InputField>
@@ -377,6 +383,8 @@
 											<v8:content>Група</v8:content>
 										</v8:item>
 									</Title>
+									<Width>35</Width>
+									<AutoMaxWidth>false</AutoMaxWidth>
 									<ContextMenu name="ОтборТипГруппыКонтекстноеМеню" id="59"/>
 									<ExtendedTooltip name="ОтборТипГруппыРасширеннаяПодсказка" id="60"/>
 								</InputField>
