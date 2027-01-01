@@ -1,6 +1,6 @@
 # ADR-0005: Галочку «Діє» вмикає лише користувач із повними правами
 
-Status: accepted 2026-12-30
+Status: superseded by ADR-0009 (прийнято 2026-12-30)
 Decided by: owner
 Spec: docs/specs/receiver-card.md, §5.5
 
