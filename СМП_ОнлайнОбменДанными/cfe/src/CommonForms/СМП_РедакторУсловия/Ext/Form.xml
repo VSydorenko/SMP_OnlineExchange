@@ -1,0 +1,473 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Условие</v8:content>
+		</v8:item>
+		<v8:item>
+			<v8:lang>uk</v8:lang>
+			<v8:content>Умова</v8:content>
+		</v8:item>
+	</Title>
+	<Width>100</Width>
+	<Height>20</Height>
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<AutoTitle>false</AutoTitle>
+	<CommandBarLocation>Bottom</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<HorizontalAlign>Right</HorizontalAlign>
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаГотово" id="1">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.Command.Готово</CommandName>
+				<ExtendedTooltip name="ФормаГотовоРасширеннаяПодсказка" id="2"/>
+			</Button>
+			<Button name="ФормаОтмена" id="3">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Отмена</CommandName>
+				<ExtendedTooltip name="ФормаОтменаРасширеннаяПодсказка" id="4"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<LabelDecoration name="ПредупреждениеЧтения" id="5">
+			<Visible>false</Visible>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пояснение</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Пояснення</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПредупреждениеЧтенияКонтекстноеМеню" id="6"/>
+			<ExtendedTooltip name="ПредупреждениеЧтенияРасширеннаяПодсказка" id="7"/>
+		</LabelDecoration>
+		<Table name="Отбор" id="8">
+			<Representation>Tree</Representation>
+			<InitialTreeView>ExpandAllLevels</InitialTreeView>
+			<DataPath>Компоновщик.Settings.Filter</DataPath>
+			<CommandSet>
+				<ExcludedCommand>SetPresentation</ExcludedCommand>
+				<ExcludedCommand>UserSettingItemProperties</ExcludedCommand>
+			</CommandSet>
+			<SearchStringLocation>None</SearchStringLocation>
+			<ViewStatusLocation>None</ViewStatusLocation>
+			<SearchControlLocation>None</SearchControlLocation>
+			<ViewMode>All</ViewMode>
+			<SettingsNamedItemDetailedRepresentation>false</SettingsNamedItemDetailedRepresentation>
+			<ContextMenu name="ОтборКонтекстноеМеню" id="9"/>
+			<AutoCommandBar name="ОтборКоманднаяПанель" id="10">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Button name="ОтборДобавить" id="11">
+						<Type>CommandBarButton</Type>
+						<Representation>Text</Representation>
+						<CommandName>Form.Item.Отбор.StandardCommand.AddFilterItem</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Добавить</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Додати</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ОтборДобавитьРасширеннаяПодсказка" id="12"/>
+					</Button>
+					<Button name="ОтборДобавитьГруппу" id="13">
+						<Type>CommandBarButton</Type>
+						<Representation>Text</Representation>
+						<CommandName>Form.Item.Отбор.StandardCommand.AddFilterItemGroup</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Добавить группу</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Додати групу</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ОтборДобавитьГруппуРасширеннаяПодсказка" id="14"/>
+					</Button>
+					<Button name="ОтборСгруппировать" id="15">
+						<Type>CommandBarButton</Type>
+						<Representation>Text</Representation>
+						<CommandName>Form.Item.Отбор.StandardCommand.GroupFilterItems</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Сгруппировать</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Згрупувати</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ОтборСгруппироватьРасширеннаяПодсказка" id="16"/>
+					</Button>
+					<Button name="ОтборРазгруппировать" id="17">
+						<Type>CommandBarButton</Type>
+						<Representation>Text</Representation>
+						<CommandName>Form.Item.Отбор.StandardCommand.Ungroup</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Разгруппировать</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Розгрупувати</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ОтборРазгруппироватьРасширеннаяПодсказка" id="18"/>
+					</Button>
+					<Button name="ОтборЗначениеПоле" id="19">
+						<Type>CommandBarButton</Type>
+						<Representation>Text</Representation>
+						<CommandName>Form.Item.Отбор.StandardCommand.UseFieldAsValue</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Значение — поле</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Значення — поле</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ОтборЗначениеПолеРасширеннаяПодсказка" id="20"/>
+					</Button>
+					<Button name="ОтборУдалить" id="21">
+						<Type>CommandBarButton</Type>
+						<Representation>Text</Representation>
+						<CommandName>Form.Item.Отбор.StandardCommand.Delete</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Удалить</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Вилучити</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ОтборУдалитьРасширеннаяПодсказка" id="22"/>
+					</Button>
+					<Button name="ОтборВверх" id="23">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Отбор.StandardCommand.MoveUp</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Вверх</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Вгору</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ОтборВверхРасширеннаяПодсказка" id="24"/>
+					</Button>
+					<Button name="ОтборВниз" id="25">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Item.Отбор.StandardCommand.MoveDown</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Вниз</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Вниз</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="ОтборВнизРасширеннаяПодсказка" id="26"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ОтборРасширеннаяПодсказка" id="27"/>
+			<SearchStringAddition name="ОтборСтрокаПоиска" id="28">
+				<AdditionSource>
+					<Item>Отбор</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОтборСтрокаПоискаКонтекстноеМеню" id="29"/>
+				<ExtendedTooltip name="ОтборСтрокаПоискаРасширеннаяПодсказка" id="30"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ОтборСостояниеПросмотра" id="31">
+				<AdditionSource>
+					<Item>Отбор</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ОтборСостояниеПросмотраКонтекстноеМеню" id="32"/>
+				<ExtendedTooltip name="ОтборСостояниеПросмотраРасширеннаяПодсказка" id="33"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ОтборУправлениеПоиском" id="34">
+				<AdditionSource>
+					<Item>Отбор</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ОтборУправлениеПоискомКонтекстноеМеню" id="35"/>
+				<ExtendedTooltip name="ОтборУправлениеПоискомРасширеннаяПодсказка" id="36"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="BeforeRowChange">ОтборПередНачаломИзменения</Event>
+				<Event name="AfterDeleteRow">ОтборПослеУдаления</Event>
+			</Events>
+			<ChildItems>
+				<CheckBoxField name="ОтборИспользование" id="37">
+					<DataPath>Компоновщик.Settings.Filter.Use</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Использование</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Використання</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>None</TitleLocation>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ОтборИспользованиеКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="ОтборИспользованиеРасширеннаяПодсказка" id="39"/>
+					<Events>
+						<Event name="OnChange">ОтборСоставПолейПриИзменении</Event>
+					</Events>
+				</CheckBoxField>
+				<ColumnGroup name="ГруппаУсловие" id="40">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Условие</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Умова</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="ГруппаУсловиеРасширеннаяПодсказка" id="41"/>
+					<ChildItems>
+						<ColumnGroup name="ГруппаЗначения" id="42">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Сравнение</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Порівняння</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<ExtendedTooltip name="ГруппаЗначенияРасширеннаяПодсказка" id="43"/>
+							<ChildItems>
+								<InputField name="ОтборЛевоеЗначение" id="44">
+									<DataPath>Компоновщик.Settings.Filter.LeftValue</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Поле</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Поле</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ОтборЛевоеЗначениеКонтекстноеМеню" id="45"/>
+									<ExtendedTooltip name="ОтборЛевоеЗначениеРасширеннаяПодсказка" id="46"/>
+									<Events>
+										<Event name="OnChange">ОтборЛевоеЗначениеПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОтборВидСравнения" id="47">
+									<DataPath>Компоновщик.Settings.Filter.ComparisonType</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сравнение</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Порівняння</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ОтборВидСравненияКонтекстноеМеню" id="48"/>
+									<ExtendedTooltip name="ОтборВидСравненияРасширеннаяПодсказка" id="49"/>
+								</InputField>
+								<InputField name="ОтборПравоеЗначение" id="50">
+									<DataPath>Компоновщик.Settings.Filter.RightValue</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Значение</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Значення</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ОтборПравоеЗначениеКонтекстноеМеню" id="51"/>
+									<ExtendedTooltip name="ОтборПравоеЗначениеРасширеннаяПодсказка" id="52"/>
+									<Events>
+										<Event name="OnChange">ОтборСоставПолейПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОтборДата" id="53">
+									<DataPath>Компоновщик.Settings.Filter.Date</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Дата</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Дата</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ОтборДатаКонтекстноеМеню" id="54"/>
+									<ExtendedTooltip name="ОтборДатаРасширеннаяПодсказка" id="55"/>
+								</InputField>
+							</ChildItems>
+						</ColumnGroup>
+						<ColumnGroup name="ГруппаТипГруппы" id="56">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Группа</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Група</v8:content>
+								</v8:item>
+							</Title>
+							<Group>Horizontal</Group>
+							<ExtendedTooltip name="ГруппаТипГруппыРасширеннаяПодсказка" id="57"/>
+							<ChildItems>
+								<InputField name="ОтборТипГруппы" id="58">
+									<DataPath>Компоновщик.Settings.Filter.GroupType</DataPath>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Группа</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Група</v8:content>
+										</v8:item>
+									</Title>
+									<ContextMenu name="ОтборТипГруппыКонтекстноеМеню" id="59"/>
+									<ExtendedTooltip name="ОтборТипГруппыРасширеннаяПодсказка" id="60"/>
+								</InputField>
+							</ChildItems>
+						</ColumnGroup>
+					</ChildItems>
+				</ColumnGroup>
+			</ChildItems>
+		</Table>
+		<LabelDecoration name="ОтсутствующиеПоля" id="61">
+			<Visible>false</Visible>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пояснение</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Пояснення</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ОтсутствующиеПоляКонтекстноеМеню" id="62"/>
+			<ExtendedTooltip name="ОтсутствующиеПоляРасширеннаяПодсказка" id="63"/>
+		</LabelDecoration>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Компоновщик" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Условие</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Умова</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>dcsset:SettingsComposer</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДопустимыеСравнения" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Допустимые сравнения</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Допустимі порівняння</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueListType</v8:Type>
+			</Type>
+			<Settings xsi:type="v8:TypeDescription"/>
+		</Attribute>
+		<Attribute name="ИдентификаторВладельца" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Идентификатор владельца</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Ідентифікатор власника</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:UUID</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Готово" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Готово</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Готово</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Готово</Action>
+		</Command>
+		<Command name="Отмена" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отмена</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Скасувати</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Отмена</Action>
+		</Command>
+	</Commands>
+</Form>

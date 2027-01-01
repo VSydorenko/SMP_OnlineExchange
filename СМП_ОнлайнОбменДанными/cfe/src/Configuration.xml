@@ -104,6 +104,7 @@
 			<EventSubscription>СМП_РегистрацияДокументаПриЗаписи</EventSubscription>
 			<EventSubscription>СМП_РегистрацияДокументаОбработкаПроведения</EventSubscription>
 			<EventSubscription>СМП_РегистрацияСправочника</EventSubscription>
+			<CommonForm>СМП_РедакторУсловия</CommonForm>
 			<Catalog>Алгоритмы</Catalog>
 			<Catalog>Значения</Catalog>
 			<Catalog>Конфигурации</Catalog>
