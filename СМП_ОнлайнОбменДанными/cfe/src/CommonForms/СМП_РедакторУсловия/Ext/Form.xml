@@ -10,7 +10,7 @@
 			<v8:content>Умова</v8:content>
 		</v8:item>
 	</Title>
-	<Width>100</Width>
+	<Width>140</Width>
 	<Height>20</Height>
 	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
@@ -83,6 +83,7 @@
 								<v8:content>Додати</v8:content>
 							</v8:item>
 						</Title>
+						<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 						<ExtendedTooltip name="ОтборДобавитьРасширеннаяПодсказка" id="12"/>
 					</Button>
 					<Button name="ОтборДобавитьГруппу" id="13">
@@ -99,6 +100,7 @@
 								<v8:content>Додати групу</v8:content>
 							</v8:item>
 						</Title>
+						<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 						<ExtendedTooltip name="ОтборДобавитьГруппуРасширеннаяПодсказка" id="14"/>
 					</Button>
 					<Button name="ОтборСгруппировать" id="15">
@@ -115,23 +117,8 @@
 								<v8:content>Згрупувати</v8:content>
 							</v8:item>
 						</Title>
+						<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 						<ExtendedTooltip name="ОтборСгруппироватьРасширеннаяПодсказка" id="16"/>
-					</Button>
-					<Button name="ОтборРазгруппировать" id="17">
-						<Type>CommandBarButton</Type>
-						<Representation>Text</Representation>
-						<CommandName>Form.Item.Отбор.StandardCommand.Ungroup</CommandName>
-						<Title>
-							<v8:item>
-								<v8:lang>ru</v8:lang>
-								<v8:content>Разгруппировать</v8:content>
-							</v8:item>
-							<v8:item>
-								<v8:lang>uk</v8:lang>
-								<v8:content>Розгрупувати</v8:content>
-							</v8:item>
-						</Title>
-						<ExtendedTooltip name="ОтборРазгруппироватьРасширеннаяПодсказка" id="18"/>
 					</Button>
 					<Button name="ОтборЗначениеПоле" id="19">
 						<Type>CommandBarButton</Type>
@@ -147,6 +134,7 @@
 								<v8:content>Значення — поле</v8:content>
 							</v8:item>
 						</Title>
+						<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 						<ExtendedTooltip name="ОтборЗначениеПолеРасширеннаяПодсказка" id="20"/>
 					</Button>
 					<Button name="ОтборУдалить" id="21">
@@ -163,6 +151,7 @@
 								<v8:content>Вилучити</v8:content>
 							</v8:item>
 						</Title>
+						<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 						<ExtendedTooltip name="ОтборУдалитьРасширеннаяПодсказка" id="22"/>
 					</Button>
 					<Button name="ОтборВверх" id="23">
@@ -178,6 +167,7 @@
 								<v8:content>Вгору</v8:content>
 							</v8:item>
 						</Title>
+						<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 						<ExtendedTooltip name="ОтборВверхРасширеннаяПодсказка" id="24"/>
 					</Button>
 					<Button name="ОтборВниз" id="25">
@@ -193,7 +183,25 @@
 								<v8:content>Вниз</v8:content>
 							</v8:item>
 						</Title>
+						<LocationInCommandBar>InCommandBar</LocationInCommandBar>
 						<ExtendedTooltip name="ОтборВнизРасширеннаяПодсказка" id="26"/>
+					</Button>
+					<Button name="ОтборРазгруппировать" id="17">
+						<Type>CommandBarButton</Type>
+						<Representation>Text</Representation>
+						<CommandName>Form.Item.Отбор.StandardCommand.Ungroup</CommandName>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Разгруппировать</v8:content>
+							</v8:item>
+							<v8:item>
+								<v8:lang>uk</v8:lang>
+								<v8:content>Розгрупувати</v8:content>
+							</v8:item>
+						</Title>
+						<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ОтборРазгруппироватьРасширеннаяПодсказка" id="18"/>
 					</Button>
 				</ChildItems>
 			</AutoCommandBar>
@@ -286,6 +294,7 @@
 											<v8:content>Поле</v8:content>
 										</v8:item>
 									</Title>
+									<AutoChoiceIncomplete>false</AutoChoiceIncomplete>
 									<ContextMenu name="ОтборЛевоеЗначениеКонтекстноеМеню" id="45"/>
 									<ExtendedTooltip name="ОтборЛевоеЗначениеРасширеннаяПодсказка" id="46"/>
 									<Events>
