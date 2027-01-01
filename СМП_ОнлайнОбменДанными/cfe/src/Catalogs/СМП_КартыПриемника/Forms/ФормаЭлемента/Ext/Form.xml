@@ -4,6 +4,7 @@
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
 		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
 		<Event name="BeforeWriteAtServer">ПередЗаписьюНаСервере</Event>
 		<Event name="FillCheckProcessingAtServer">ОбработкаПроверкиЗаполненияНаСервере</Event>
@@ -65,6 +66,67 @@
 						<Event name="StartChoice">ОбъектПредставлениеНачалоВыбора</Event>
 					</Events>
 				</InputField>
+				<InputField name="КлючевойРеквизит" id="455">
+					<DataPath>Объект.КлючевойРеквизит</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ключевой реквизит</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Ключовий реквізит</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Реквизит, значение которого отличает эту карту от других карт того же объекта. Пусто - карта на все случаи</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Реквізит, значення якого відрізняє цю картку від інших карток того самого об'єкта. Порожньо - картка на всі випадки</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ClearButton>true</ClearButton>
+					<TextEdit>false</TextEdit>
+					<ContextMenu name="КлючевойРеквизитКонтекстноеМеню" id="456"/>
+					<ExtendedTooltip name="КлючевойРеквизитРасширеннаяПодсказка" id="457"/>
+					<Events>
+						<Event name="OnChange">КлючевойРеквизитПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="КлючевоеЗначение" id="458">
+					<DataPath>КлючевоеЗначениеПоле</DataPath>
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Значення</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение ключевого реквизита, для которого эта карта</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Значення ключового реквізиту, для якого ця картка</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ContextMenu name="КлючевоеЗначениеКонтекстноеМеню" id="459"/>
+					<ExtendedTooltip name="КлючевоеЗначениеРасширеннаяПодсказка" id="460"/>
+					<Events>
+						<Event name="OnChange">КлючевоеЗначениеПриИзменении</Event>
+						<Event name="StartChoice">КлючевоеЗначениеНачалоВыбора</Event>
+						<Event name="Clearing">КлючевоеЗначениеОчистка</Event>
+					</Events>
+				</InputField>
 				<InputField name="Наименование" id="8">
 					<DataPath>Объект.Description</DataPath>
 					<Title>
@@ -94,6 +156,9 @@
 					</Title>
 					<ContextMenu name="ВладелецКонтекстноеМеню" id="12"/>
 					<ExtendedTooltip name="ВладелецРасширеннаяПодсказка" id="13"/>
+					<Events>
+						<Event name="OnChange">ВладелецПриИзменении</Event>
+					</Events>
 				</InputField>
 			</ChildItems>
 		</UsualGroup>
@@ -611,6 +676,202 @@
 													<Events>
 														<Event name="OnChange">ПоляПоискаЧтоИменноПриИзменении</Event>
 														<Event name="StartChoice">ПоляПоискаЧтоИменноНачалоВыбора</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаУсловияСпособа" id="375">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Условия</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Умови</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>true</ShowTitle>
+									<Visible>false</Visible>
+									<ExtendedTooltip name="ГруппаУсловияСпособаРасширеннаяПодсказка" id="376"/>
+									<ChildItems>
+										<Table name="УсловияСпособа" id="377">
+											<DataPath>СтрокиУсловий</DataPath>
+											<CommandSet>
+												<ExcludedCommand>Copy</ExcludedCommand>
+												<ExcludedCommand>MoveDown</ExcludedCommand>
+												<ExcludedCommand>MoveUp</ExcludedCommand>
+												<ExcludedCommand>SortListAsc</ExcludedCommand>
+												<ExcludedCommand>SortListDesc</ExcludedCommand>
+											</CommandSet>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="УсловияСпособаКонтекстноеМеню" id="378">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="УсловияСпособаДобавитьКонтекст" id="379">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.УсловияДобавить</CommandName>
+														<ExtendedTooltip name="УсловияСпособаДобавитьКонтекстРасширеннаяПодсказка" id="380"/>
+													</Button>
+													<Button name="УсловияСпособаУдалитьКонтекст" id="381">
+														<Type>CommandBarButton</Type>
+														<Representation>Text</Representation>
+														<CommandName>Form.Item.УсловияСпособа.StandardCommand.Delete</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Удалить</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uk</v8:lang>
+																<v8:content>Вилучити</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="УсловияСпособаУдалитьКонтекстРасширеннаяПодсказка" id="382"/>
+													</Button>
+													<Button name="УсловияСпособаВверхКонтекст" id="383">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.УсловияВверх</CommandName>
+														<ExtendedTooltip name="УсловияСпособаВверхКонтекстРасширеннаяПодсказка" id="384"/>
+													</Button>
+													<Button name="УсловияСпособаВнизКонтекст" id="385">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.УсловияВниз</CommandName>
+														<ExtendedTooltip name="УсловияСпособаВнизКонтекстРасширеннаяПодсказка" id="386"/>
+													</Button>
+												</ChildItems>
+											</ContextMenu>
+											<AutoCommandBar name="УсловияСпособаКоманднаяПанель" id="387">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="УсловияСпособаДобавить" id="388">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.УсловияДобавить</CommandName>
+														<ExtendedTooltip name="УсловияСпособаДобавитьРасширеннаяПодсказка" id="389"/>
+													</Button>
+													<Button name="УсловияСпособаУдалить" id="390">
+														<Type>CommandBarButton</Type>
+														<Representation>Text</Representation>
+														<CommandName>Form.Item.УсловияСпособа.StandardCommand.Delete</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Удалить</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uk</v8:lang>
+																<v8:content>Вилучити</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="УсловияСпособаУдалитьРасширеннаяПодсказка" id="391"/>
+													</Button>
+													<Button name="УсловияСпособаВверх" id="392">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.УсловияВверх</CommandName>
+														<ExtendedTooltip name="УсловияСпособаВверхРасширеннаяПодсказка" id="393"/>
+													</Button>
+													<Button name="УсловияСпособаВниз" id="394">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.УсловияВниз</CommandName>
+														<ExtendedTooltip name="УсловияСпособаВнизРасширеннаяПодсказка" id="395"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="УсловияСпособаРасширеннаяПодсказка" id="396"/>
+											<SearchStringAddition name="УсловияСпособаСтрокаПоиска" id="397">
+												<AdditionSource>
+													<Item>УсловияСпособа</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="УсловияСпособаСтрокаПоискаКонтекстноеМеню" id="398"/>
+												<ExtendedTooltip name="УсловияСпособаСтрокаПоискаРасширеннаяПодсказка" id="399"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="УсловияСпособаСостояниеПросмотра" id="400">
+												<AdditionSource>
+													<Item>УсловияСпособа</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="УсловияСпособаСостояниеПросмотраКонтекстноеМеню" id="401"/>
+												<ExtendedTooltip name="УсловияСпособаСостояниеПросмотраРасширеннаяПодсказка" id="402"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="УсловияСпособаУправлениеПоиском" id="403">
+												<AdditionSource>
+													<Item>УсловияСпособа</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="УсловияСпособаУправлениеПоискомКонтекстноеМеню" id="404"/>
+												<ExtendedTooltip name="УсловияСпособаУправлениеПоискомРасширеннаяПодсказка" id="405"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="BeforeAddRow">УсловияСпособаПередНачаломДобавления</Event>
+												<Event name="BeforeDeleteRow">УсловияСпособаПередУдалением</Event>
+												<Event name="AfterDeleteRow">УсловияСпособаПослеУдаления</Event>
+												<Event name="BeforeRowChange">УсловияСпособаПередНачаломИзменения</Event>
+												<Event name="OnActivateRow">УсловияСпособаПриАктивизацииСтроки</Event>
+												<Event name="OnActivateCell">УсловияСпособаПриАктивизацииЯчейки</Event>
+											</Events>
+											<ChildItems>
+												<InputField name="УсловияСпособаЕсли" id="406">
+													<DataPath>СтрокиУсловий.УсловиеПредставление</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Если</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uk</v8:lang>
+															<v8:content>Якщо</v8:content>
+														</v8:item>
+													</Title>
+													<ChoiceButton>true</ChoiceButton>
+													<ClearButton>true</ClearButton>
+													<TextEdit>false</TextEdit>
+													<ContextMenu name="УсловияСпособаЕслиКонтекстноеМеню" id="407"/>
+													<ExtendedTooltip name="УсловияСпособаЕслиРасширеннаяПодсказка" id="408"/>
+													<Events>
+														<Event name="OnChange">УсловияСпособаЕслиПриИзменении</Event>
+														<Event name="StartChoice">УсловияСпособаЕслиНачалоВыбора</Event>
+													</Events>
+												</InputField>
+												<InputField name="УсловияСпособаСпособ" id="409">
+													<DataPath>СтрокиУсловий.Способ</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Чем</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uk</v8:lang>
+															<v8:content>Чим</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="УсловияСпособаСпособКонтекстноеМеню" id="410"/>
+													<ExtendedTooltip name="УсловияСпособаСпособРасширеннаяПодсказка" id="411"/>
+													<Events>
+														<Event name="OnChange">УсловияСпособаСпособПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="УсловияСпособаЧтоИменно" id="412">
+													<DataPath>СтрокиУсловий.ЧтоИменно</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>То</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uk</v8:lang>
+															<v8:content>Тоді</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="УсловияСпособаЧтоИменноКонтекстноеМеню" id="413"/>
+													<ExtendedTooltip name="УсловияСпособаЧтоИменноРасширеннаяПодсказка" id="414"/>
+													<Events>
+														<Event name="OnChange">УсловияСпособаЧтоИменноПриИзменении</Event>
+														<Event name="StartChoice">УсловияСпособаЧтоИменноНачалоВыбора</Event>
 													</Events>
 												</InputField>
 											</ChildItems>
@@ -1420,6 +1681,202 @@
 										</Table>
 									</ChildItems>
 								</UsualGroup>
+								<UsualGroup name="ГруппаУсловияСпособаТаблицы" id="415">
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Условия</v8:content>
+										</v8:item>
+										<v8:item>
+											<v8:lang>uk</v8:lang>
+											<v8:content>Умови</v8:content>
+										</v8:item>
+									</Title>
+									<Group>Vertical</Group>
+									<Representation>None</Representation>
+									<ShowTitle>true</ShowTitle>
+									<Visible>false</Visible>
+									<ExtendedTooltip name="ГруппаУсловияСпособаТаблицыРасширеннаяПодсказка" id="416"/>
+									<ChildItems>
+										<Table name="УсловияСпособаТаблицы" id="417">
+											<DataPath>СтрокиУсловий</DataPath>
+											<CommandSet>
+												<ExcludedCommand>Copy</ExcludedCommand>
+												<ExcludedCommand>MoveDown</ExcludedCommand>
+												<ExcludedCommand>MoveUp</ExcludedCommand>
+												<ExcludedCommand>SortListAsc</ExcludedCommand>
+												<ExcludedCommand>SortListDesc</ExcludedCommand>
+											</CommandSet>
+											<RowFilter xsi:nil="true"/>
+											<ContextMenu name="УсловияСпособаТаблицыКонтекстноеМеню" id="418">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="УсловияСпособаТаблицыДобавитьКонтекст" id="419">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.УсловияДобавить</CommandName>
+														<ExtendedTooltip name="УсловияСпособаТаблицыДобавитьКонтекстРасширеннаяПодсказка" id="420"/>
+													</Button>
+													<Button name="УсловияСпособаТаблицыУдалитьКонтекст" id="421">
+														<Type>CommandBarButton</Type>
+														<Representation>Text</Representation>
+														<CommandName>Form.Item.УсловияСпособаТаблицы.StandardCommand.Delete</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Удалить</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uk</v8:lang>
+																<v8:content>Вилучити</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="УсловияСпособаТаблицыУдалитьКонтекстРасширеннаяПодсказка" id="422"/>
+													</Button>
+													<Button name="УсловияСпособаТаблицыВверхКонтекст" id="423">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.УсловияВверх</CommandName>
+														<ExtendedTooltip name="УсловияСпособаТаблицыВверхКонтекстРасширеннаяПодсказка" id="424"/>
+													</Button>
+													<Button name="УсловияСпособаТаблицыВнизКонтекст" id="425">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.УсловияВниз</CommandName>
+														<ExtendedTooltip name="УсловияСпособаТаблицыВнизКонтекстРасширеннаяПодсказка" id="426"/>
+													</Button>
+												</ChildItems>
+											</ContextMenu>
+											<AutoCommandBar name="УсловияСпособаТаблицыКоманднаяПанель" id="427">
+												<Autofill>false</Autofill>
+												<ChildItems>
+													<Button name="УсловияСпособаТаблицыДобавить" id="428">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.УсловияДобавить</CommandName>
+														<ExtendedTooltip name="УсловияСпособаТаблицыДобавитьРасширеннаяПодсказка" id="429"/>
+													</Button>
+													<Button name="УсловияСпособаТаблицыУдалить" id="430">
+														<Type>CommandBarButton</Type>
+														<Representation>Text</Representation>
+														<CommandName>Form.Item.УсловияСпособаТаблицы.StandardCommand.Delete</CommandName>
+														<Title>
+															<v8:item>
+																<v8:lang>ru</v8:lang>
+																<v8:content>Удалить</v8:content>
+															</v8:item>
+															<v8:item>
+																<v8:lang>uk</v8:lang>
+																<v8:content>Вилучити</v8:content>
+															</v8:item>
+														</Title>
+														<ExtendedTooltip name="УсловияСпособаТаблицыУдалитьРасширеннаяПодсказка" id="431"/>
+													</Button>
+													<Button name="УсловияСпособаТаблицыВверх" id="432">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.УсловияВверх</CommandName>
+														<ExtendedTooltip name="УсловияСпособаТаблицыВверхРасширеннаяПодсказка" id="433"/>
+													</Button>
+													<Button name="УсловияСпособаТаблицыВниз" id="434">
+														<Type>CommandBarButton</Type>
+														<CommandName>Form.Command.УсловияВниз</CommandName>
+														<ExtendedTooltip name="УсловияСпособаТаблицыВнизРасширеннаяПодсказка" id="435"/>
+													</Button>
+												</ChildItems>
+											</AutoCommandBar>
+											<ExtendedTooltip name="УсловияСпособаТаблицыРасширеннаяПодсказка" id="436"/>
+											<SearchStringAddition name="УсловияСпособаТаблицыСтрокаПоиска" id="437">
+												<AdditionSource>
+													<Item>УсловияСпособаТаблицы</Item>
+													<Type>SearchStringRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="УсловияСпособаТаблицыСтрокаПоискаКонтекстноеМеню" id="438"/>
+												<ExtendedTooltip name="УсловияСпособаТаблицыСтрокаПоискаРасширеннаяПодсказка" id="439"/>
+											</SearchStringAddition>
+											<ViewStatusAddition name="УсловияСпособаТаблицыСостояниеПросмотра" id="440">
+												<AdditionSource>
+													<Item>УсловияСпособаТаблицы</Item>
+													<Type>ViewStatusRepresentation</Type>
+												</AdditionSource>
+												<ContextMenu name="УсловияСпособаТаблицыСостояниеПросмотраКонтекстноеМеню" id="441"/>
+												<ExtendedTooltip name="УсловияСпособаТаблицыСостояниеПросмотраРасширеннаяПодсказка" id="442"/>
+											</ViewStatusAddition>
+											<SearchControlAddition name="УсловияСпособаТаблицыУправлениеПоиском" id="443">
+												<AdditionSource>
+													<Item>УсловияСпособаТаблицы</Item>
+													<Type>SearchControl</Type>
+												</AdditionSource>
+												<ContextMenu name="УсловияСпособаТаблицыУправлениеПоискомКонтекстноеМеню" id="444"/>
+												<ExtendedTooltip name="УсловияСпособаТаблицыУправлениеПоискомРасширеннаяПодсказка" id="445"/>
+											</SearchControlAddition>
+											<Events>
+												<Event name="BeforeAddRow">УсловияСпособаПередНачаломДобавления</Event>
+												<Event name="BeforeDeleteRow">УсловияСпособаПередУдалением</Event>
+												<Event name="AfterDeleteRow">УсловияСпособаПослеУдаления</Event>
+												<Event name="BeforeRowChange">УсловияСпособаПередНачаломИзменения</Event>
+												<Event name="OnActivateRow">УсловияСпособаПриАктивизацииСтроки</Event>
+												<Event name="OnActivateCell">УсловияСпособаПриАктивизацииЯчейки</Event>
+											</Events>
+											<ChildItems>
+												<InputField name="УсловияСпособаТаблицыЕсли" id="446">
+													<DataPath>СтрокиУсловий.УсловиеПредставление</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Если</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uk</v8:lang>
+															<v8:content>Якщо</v8:content>
+														</v8:item>
+													</Title>
+													<ChoiceButton>true</ChoiceButton>
+													<ClearButton>true</ClearButton>
+													<TextEdit>false</TextEdit>
+													<ContextMenu name="УсловияСпособаТаблицыЕслиКонтекстноеМеню" id="447"/>
+													<ExtendedTooltip name="УсловияСпособаТаблицыЕслиРасширеннаяПодсказка" id="448"/>
+													<Events>
+														<Event name="OnChange">УсловияСпособаЕслиПриИзменении</Event>
+														<Event name="StartChoice">УсловияСпособаЕслиНачалоВыбора</Event>
+													</Events>
+												</InputField>
+												<InputField name="УсловияСпособаТаблицыСпособ" id="449">
+													<DataPath>СтрокиУсловий.Способ</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Чем</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uk</v8:lang>
+															<v8:content>Чим</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="УсловияСпособаТаблицыСпособКонтекстноеМеню" id="450"/>
+													<ExtendedTooltip name="УсловияСпособаТаблицыСпособРасширеннаяПодсказка" id="451"/>
+													<Events>
+														<Event name="OnChange">УсловияСпособаСпособПриИзменении</Event>
+													</Events>
+												</InputField>
+												<InputField name="УсловияСпособаТаблицыЧтоИменно" id="452">
+													<DataPath>СтрокиУсловий.ЧтоИменно</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>То</v8:content>
+														</v8:item>
+														<v8:item>
+															<v8:lang>uk</v8:lang>
+															<v8:content>Тоді</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="УсловияСпособаТаблицыЧтоИменноКонтекстноеМеню" id="453"/>
+													<ExtendedTooltip name="УсловияСпособаТаблицыЧтоИменноРасширеннаяПодсказка" id="454"/>
+													<Events>
+														<Event name="OnChange">УсловияСпособаЧтоИменноПриИзменении</Event>
+														<Event name="StartChoice">УсловияСпособаЧтоИменноНачалоВыбора</Event>
+													</Events>
+												</InputField>
+											</ChildItems>
+										</Table>
+									</ChildItems>
+								</UsualGroup>
 							</ChildItems>
 						</UsualGroup>
 					</ChildItems>
@@ -1885,11 +2342,6 @@
 						<v8:Type>xs:boolean</v8:Type>
 					</Type>
 				</Column>
-				<Column name="ЕстьУсловия" id="16">
-					<Type>
-						<v8:Type>xs:boolean</v8:Type>
-					</Type>
-				</Column>
 				<Column name="ОбъектПоискаПоТипу" id="17">
 					<Type>
 						<v8:Type>xs:string</v8:Type>
@@ -2147,6 +2599,26 @@
 					</Type>
 				</Column>
 				<Column name="УсловиеОбязательностиИзменено" id="50">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="УсловияВКарте" id="51">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЭтоКлюч" id="52">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СвоеИспользовать" id="53">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="МожетБытьКлючом" id="54">
 					<Type>
 						<v8:Type>xs:boolean</v8:Type>
 					</Type>
@@ -2884,7 +3356,7 @@
 						</v8:StringQualifiers>
 					</Type>
 				</Column>
-				<Column name="Значение" id="7">
+				<Column name="ЗначениеСтрокой" id="7">
 					<Type>
 						<v8:Type>xs:string</v8:Type>
 						<v8:StringQualifiers>
@@ -2912,6 +3384,80 @@
 						</v8:NumberQualifiers>
 					</Type>
 				</Column>
+				<Column name="ЭтоИначе" id="10">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ТипРеквизита" id="11">
+					<Type>
+						<v8:Type>v8:TypeDescription</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЗначениеВозможно" id="12">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ЧтоИменно" id="13">
+					<Type/>
+				</Column>
+				<Column name="ПустоеЗначение" id="14">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПутьПредставление" id="15">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ЗначениеКарты" id="16">
+					<Type/>
+				</Column>
+				<Column name="ЗначениеИзменено" id="17">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НеВосстановлено" id="18">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="НеЧитается" id="19">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПрежнийСпособ" id="20">
+					<Type>
+						<v8:Type>cfg:EnumRef.СМП_СпособыЗаполнения</v8:Type>
+					</Type>
+				</Column>
+				<Column name="СпособКарты" id="21">
+					<Type>
+						<v8:Type>cfg:EnumRef.СМП_СпособыЗаполнения</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПутьКарты" id="22">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>1000</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Пишется" id="23">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
 			</Columns>
 		</Attribute>
 		<Attribute name="СнимокСтрокАдрес" id="49">
@@ -2929,6 +3475,92 @@
 				<v8:Type>xs:string</v8:Type>
 				<v8:StringQualifiers>
 					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИдентификаторНовогоУсловия" id="50">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Идентификатор нового условия</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Ідентифікатор нової умови</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="КлючевоеЗначениеПоле" id="51">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Значение</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Значення</v8:content>
+				</v8:item>
+			</Title>
+			<Type/>
+		</Attribute>
+		<Attribute name="КлючНеВосстановлен" id="52">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ключевое значение не восстановлено</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Ключове значення не відновлено</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="СоставленноеИмя" id="53">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Составленное имя метода</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Складена назва методу</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ПрежнийКлючевойРеквизит" id="54">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прежний ключевой реквизит</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Попередній ключовий реквізит</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>150</v8:Length>
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
 			</Type>
@@ -3003,6 +3635,75 @@
 				</v8:item>
 			</ToolTip>
 			<Action>УдалитьИсточник</Action>
+		</Command>
+		<Command name="УсловияВверх" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вверх</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Вгору</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Поднять условие выше</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Підняти умову вище</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УсловияВверх</Action>
+		</Command>
+		<Command name="УсловияВниз" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вниз</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Вниз</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Опустить условие ниже</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Опустити умову нижче</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УсловияВниз</Action>
+		</Command>
+		<Command name="УсловияДобавить" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Додати</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить условие перед «иначе»</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Додати умову перед «інакше»</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УсловияДобавить</Action>
 		</Command>
 	</Commands>
 </Form>
