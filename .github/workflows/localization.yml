@@ -1,0 +1,23 @@
+name: localization
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  localization:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Тег бази порівняння
+        run: git fetch --depth=1 origin refs/tags/base/3.5:refs/tags/base/3.5
+
+      - name: Самоперевірка
+        run: pwsh -NoProfile -File tools/check-localization-changed.ps1 -SelfTest
+
+      - name: Перевірка двох мов
+        run: pwsh -NoProfile -File tools/check-localization-changed.ps1

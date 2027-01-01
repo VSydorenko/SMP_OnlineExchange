@@ -63,6 +63,7 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<CommonModule>СМП_КартыДанныеПробы</CommonModule>
 			<CommonModule>СМП_ОбменТестыКонтрольХарнеса</CommonModule>
 		</ChildObjects>
 	</Configuration>
