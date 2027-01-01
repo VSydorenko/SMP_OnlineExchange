@@ -88,6 +88,7 @@
 			<CommonModule>СМП_КартыЗначения</CommonModule>
 			<CommonModule>СМП_КартыОписаниеОбъекта</CommonModule>
 			<CommonModule>СМП_КартыПриемника</CommonModule>
+			<CommonModule>СМП_КартыПроверка</CommonModule>
 			<CommonModule>СМП_КартыУсловия</CommonModule>
 			<CommonModule>СМП_КоннекторHTTP</CommonModule>
 			<CommonModule>СМП_ОбщегоНазначения</CommonModule>
