@@ -2015,6 +2015,20 @@
 						<v8:Type>xs:boolean</v8:Type>
 					</Type>
 				</Column>
+				<Column name="ДляПоиска" id="45">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПрежнийТипПоиска" id="46">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>150</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
 			</Columns>
 		</Attribute>
 		<Attribute name="СтрокиПоиска" id="5">
@@ -2155,6 +2169,11 @@
 				<Column name="НеЧитается" id="16">
 					<Type>
 						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="ПрежнийСпособ" id="17">
+					<Type>
+						<v8:Type>cfg:EnumRef.СМП_СпособыЗаполнения</v8:Type>
 					</Type>
 				</Column>
 			</Columns>
@@ -2624,11 +2643,11 @@
 			<ToolTip>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Включить реквизиты, заполнения которых требует конфигурация: «от отправителя, обязательно». Там, где свое заполнение уже задано, «Откуда брать» не меняется</v8:content>
+					<v8:content>Включить реквизиты, заполнения которых требует конфигурация. Пустое «Откуда брать» получает «от отправителя», сделанный выбор не меняется. «Обязательно» выбирают сами</v8:content>
 				</v8:item>
 				<v8:item>
 					<v8:lang>uk</v8:lang>
-					<v8:content>Увімкнути реквізити, заповнення яких вимагає конфігурація: «від відправника, обов'язково». Там, де своє заповнення вже задано, «Звідки брати» не змінюється</v8:content>
+					<v8:content>Увімкнути реквізити, заповнення яких вимагає конфігурація. Порожнє «Звідки брати» отримує «від відправника», зроблений вибір не змінюється. «Обов'язково» вибирають самі</v8:content>
 				</v8:item>
 			</ToolTip>
 			<Action>ВключитьОбязательные</Action>
