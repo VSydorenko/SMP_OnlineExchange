@@ -89,6 +89,22 @@
 					<ContextMenu name="НаименованиеКонтекстноеМеню" id="18"/>
 					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="19"/>
 				</LabelField>
+				<LabelField name="КлючевоеЗначениеТекст" id="23">
+					<DataPath>Список.КлючевоеЗначениеТекст</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Значение</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Значення</v8:content>
+						</v8:item>
+					</Title>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="КлючевоеЗначениеТекстКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="КлючевоеЗначениеТекстРасширеннаяПодсказка" id="25"/>
+				</LabelField>
 				<CheckBoxField name="Действует" id="20">
 					<DataPath>Список.Действует</DataPath>
 					<Title>
