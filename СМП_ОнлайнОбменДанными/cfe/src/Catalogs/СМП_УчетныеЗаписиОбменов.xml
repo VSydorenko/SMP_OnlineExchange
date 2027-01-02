@@ -30,6 +30,10 @@
 					<v8:lang>ru</v8:lang>
 					<v8:content>Учетные записи обменов данными</v8:content>
 				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Облікові записи обмінів даними</v8:content>
+				</v8:item>
 			</Synonym>
 			<Comment/>
 			<Hierarchical>false</Hierarchical>
@@ -325,11 +329,19 @@
 					<v8:lang>ru</v8:lang>
 					<v8:content>Учетная запись обмена</v8:content>
 				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Обліковий запис обміну</v8:content>
+				</v8:item>
 			</ObjectPresentation>
 			<ExtendedObjectPresentation>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
 					<v8:content>Учетная запись обмена данными</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Обліковий запис обміну даними</v8:content>
 				</v8:item>
 			</ExtendedObjectPresentation>
 			<ListPresentation/>
@@ -338,6 +350,10 @@
 				<v8:item>
 					<v8:lang>ru</v8:lang>
 					<v8:content>Список настроек обменов данными</v8:content>
+				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>Список налаштувань обмінів даними</v8:content>
 				</v8:item>
 			</Explanation>
 			<CreateOnInput>Use</CreateOnInput>
@@ -354,6 +370,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм после загрузки правил обмена</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм після завантаження правил обміну</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -399,6 +419,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм перед выгрузкой данных</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм перед вивантаженням даних</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -442,6 +466,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм перед получением измененных объектов</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм перед отриманням змінених об'єктів</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -487,6 +515,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм перед выгрузкой объекта</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм перед вивантаженням об'єкта</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -530,6 +562,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм перед отправкой информации об удалении</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм перед відправленням інформації про видалення</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -575,6 +611,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм перед конвертацией объекта</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм перед конвертацією об'єкта</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -618,6 +658,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм после выгрузки объекта</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм після вивантаження об'єкта</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -663,6 +707,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм после выгрузки данных</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм після вивантаження даних</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -706,6 +754,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм перед загрузкой данных</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм перед завантаженням даних</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -751,6 +803,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм после загрузки параметров</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм після завантаження параметрів</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -794,6 +850,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм после получения информации об узлах обмена</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм після отримання інформації про вузли обміну</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -839,6 +899,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм перед загрузкой объекта</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм перед завантаженням об'єкта</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -882,6 +946,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм при получении информации об удалении</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм під час отримання інформації про видалення</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -927,6 +995,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм после загрузки объекта</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм після завантаження об'єкта</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -970,6 +1042,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Алгоритм после загрузки данных</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Алгоритм після завантаження даних</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -1015,6 +1091,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Дата начала выгрузки документов</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Дата початку вивантаження документів</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -1057,6 +1137,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>ID обмена</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>ID обміну</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -1102,6 +1186,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Имя пользователя</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Ім'я користувача</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -1146,6 +1234,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Конфигурация-источник</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Конфігурація-відправник</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -1185,6 +1277,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Имя информационной базы на сервере</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Ім'я інформаційної бази на сервері</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -1230,6 +1326,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Имя сервера 1С Предприятия</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Ім'я сервера 1С Підприємства</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -1273,6 +1373,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Комментарий</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Коментар</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -1318,6 +1422,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Настройка обмена</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Налаштування обміну</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -1357,6 +1465,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Описание</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Опис</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -1402,6 +1514,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Описание выгружаемых данных</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Опис даних, що вивантажуються</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -1445,6 +1561,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Пароль пользователя</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Пароль користувача</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -1490,6 +1610,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Режим отладки</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Режим налагодження</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -1529,6 +1653,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Способ подключения</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Спосіб підключення</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -1570,6 +1698,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Удалять сопоставленные объекты в приемнике при их удалении в источнике</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Видаляти зіставлені об'єкти в приймачі під час їх видалення у відправнику</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -1609,6 +1741,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Каталог обмена</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Каталог обміну</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -1654,6 +1790,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Адрес подключения</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Адреса підключення</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -1698,6 +1838,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Конфигурация-приемник</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Конфігурація-приймач</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -1738,6 +1882,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Загружать данные в режиме обмена</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Завантажувати дані в режимі обміну</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<Type>
@@ -1777,6 +1925,10 @@
 						<v8:item>
 							<v8:lang>ru</v8:lang>
 							<v8:content>Записывать в информационную базу только измененные объекты</v8:content>
+						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Записувати в інформаційну базу лише змінені об'єкти</v8:content>
 						</v8:item>
 					</Synonym>
 					<Comment/>
@@ -1925,6 +2077,10 @@
 							<v8:lang>ru</v8:lang>
 							<v8:content>Объекты к выгрузке</v8:content>
 						</v8:item>
+						<v8:item>
+							<v8:lang>uk</v8:lang>
+							<v8:content>Об'єкти до вивантаження</v8:content>
+						</v8:item>
 					</Synonym>
 					<Comment/>
 					<ToolTip/>
@@ -1940,6 +2096,10 @@
 								<v8:item>
 									<v8:lang>ru</v8:lang>
 									<v8:content>Параметры запроса</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Параметри запиту</v8:content>
 								</v8:item>
 							</Synonym>
 							<Comment/>
@@ -1977,6 +2137,10 @@
 								<v8:item>
 									<v8:lang>ru</v8:lang>
 									<v8:content>Текст запроса</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Текст запиту</v8:content>
 								</v8:item>
 							</Synonym>
 							<Comment/>
@@ -2019,6 +2183,10 @@
 									<v8:lang>ru</v8:lang>
 									<v8:content>Имя объекта</v8:content>
 								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Ім'я об'єкта</v8:content>
+								</v8:item>
 							</Synonym>
 							<Comment/>
 							<Type>
@@ -2059,6 +2227,10 @@
 								<v8:item>
 									<v8:lang>ru</v8:lang>
 									<v8:content>Полное имя объекта</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Повне ім'я об'єкта</v8:content>
 								</v8:item>
 							</Synonym>
 							<Comment/>
@@ -2101,6 +2273,10 @@
 									<v8:lang>ru</v8:lang>
 									<v8:content>Синоним</v8:content>
 								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Синонім</v8:content>
+								</v8:item>
 							</Synonym>
 							<Comment/>
 							<Type>
@@ -2142,6 +2318,10 @@
 									<v8:lang>ru</v8:lang>
 									<v8:content>СКДДля отборов</v8:content>
 								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>СКД для відборів</v8:content>
+								</v8:item>
 							</Synonym>
 							<Comment/>
 							<Type>
@@ -2178,6 +2358,10 @@
 								<v8:item>
 									<v8:lang>ru</v8:lang>
 									<v8:content>Отбор</v8:content>
+								</v8:item>
+								<v8:item>
+									<v8:lang>uk</v8:lang>
+									<v8:content>Відбір</v8:content>
 								</v8:item>
 							</Synonym>
 							<Comment/>
