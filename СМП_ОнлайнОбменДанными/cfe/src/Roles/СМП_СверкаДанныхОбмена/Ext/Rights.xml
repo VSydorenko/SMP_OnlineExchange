@@ -4,10 +4,32 @@
 	<setForAttributesByDefault>true</setForAttributesByDefault>
 	<independentRightsOfChildObjects>false</independentRightsOfChildObjects>
 	<object>
+		<name>Catalog.СМП_УчетныеЗаписиОбменов.Attribute.ОписаниеAPI</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.СМП_ПолученныеОбъекты</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.СМП_УчетныеЗаписиОбменов.Attribute.Механизм</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -38,6 +60,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.СопоставлениеЗначений</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.СМП_УчетныеЗаписиОбменов</name>
 		<right>
 			<name>Read</name>
@@ -50,6 +83,61 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.ОбщийОтбор</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.СопоставлениеЗначений.Attribute.Значение</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.СопоставлениеЗначений.Attribute.ЗначениеТекст</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.ОбщийОтбор.Attribute.ЗначениеТекст</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.СопоставлениеЗначений.Attribute.Список</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -76,6 +164,17 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.СопоставлениеЗначений.Attribute.ЗначениеПриемника</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -139,106 +238,7 @@
 		</right>
 	</object>
 	<object>
-		<name>Catalog.СМП_УчетныеЗаписиОбменов.Attribute.Механизм</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СМП_УчетныеЗаписиОбменов.Attribute.ОписаниеAPI</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.ОбщийОтбор</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.ОбщийОтбор.Attribute.Значение</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.ОбщийОтбор.Attribute.ЗначениеТекст</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.СопоставлениеЗначений</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.СопоставлениеЗначений.Attribute.Список</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.СопоставлениеЗначений.Attribute.Значение</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.СопоставлениеЗначений.Attribute.ЗначениеТекст</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>Catalog.СМП_УчетныеЗаписиОбменов.TabularSection.СопоставлениеЗначений.Attribute.ЗначениеПриемника</name>
 		<right>
 			<name>View</name>
 			<value>false</value>
