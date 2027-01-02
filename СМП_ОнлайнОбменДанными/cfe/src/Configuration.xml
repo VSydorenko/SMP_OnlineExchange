@@ -51,6 +51,10 @@
 					<v8:lang>ru</v8:lang>
 					<v8:content>simplyExchange</v8:content>
 				</v8:item>
+				<v8:item>
+					<v8:lang>uk</v8:lang>
+					<v8:content>simplyExchange</v8:content>
+				</v8:item>
 			</Synonym>
 			<Comment/>
 			<ConfigurationExtensionPurpose>AddOn</ConfigurationExtensionPurpose>
@@ -59,7 +63,7 @@
 			<ConfigurationExtensionCompatibilityMode>Version8_3_17</ConfigurationExtensionCompatibilityMode>
 			<ScriptVariant>Russian</ScriptVariant>
 			<Vendor>https://simplysoft.com.ua/</Vendor>
-			<Version>3.5.0.12</Version>
+			<Version>4.0.1.3</Version>
 			<BriefInformation/>
 			<DetailedInformation/>
 			<Copyright/>
@@ -68,6 +72,7 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Language>Украинский</Language>
 			<Subsystem>СМП_ОнлайнОбменДанными</Subsystem>
 			<CommonPicture>СМП_ОбъектыМетаданных</CommonPicture>
 			<CommonPicture>СМП_ДлительнаяОперация80</CommonPicture>
@@ -90,11 +95,18 @@
 			<CommonModule>СМП_РедакторКодаКлиент</CommonModule>
 			<CommonModule>СМП_РедакторКодаСервер</CommonModule>
 			<CommonModule>СМП_СобытияОтправкиДанных</CommonModule>
+			<CommonModule>СМП_КартыЗависимости</CommonModule>
+			<CommonModule>СМП_КартыЗначения</CommonModule>
+			<CommonModule>СМП_КартыОписаниеОбъекта</CommonModule>
+			<CommonModule>СМП_КартыПриемника</CommonModule>
+			<CommonModule>СМП_КартыПроверка</CommonModule>
+			<CommonModule>СМП_КартыУсловия</CommonModule>
 			<HTTPService>СМП_ОбменДанными</HTTPService>
 			<EventSubscription>СМП_РегистрацияДокументаПередЗаписью</EventSubscription>
 			<EventSubscription>СМП_РегистрацияДокументаПриЗаписи</EventSubscription>
 			<EventSubscription>СМП_РегистрацияДокументаОбработкаПроведения</EventSubscription>
 			<EventSubscription>СМП_РегистрацияСправочника</EventSubscription>
+			<CommonForm>СМП_РедакторУсловия</CommonForm>
 			<Catalog>Алгоритмы</Catalog>
 			<Catalog>Значения</Catalog>
 			<Catalog>Конфигурации</Catalog>
@@ -105,6 +117,8 @@
 			<Catalog>Свойства</Catalog>
 			<Catalog>СМП_ПравилаСверки</Catalog>
 			<Catalog>СМП_УчетныеЗаписиОбменов</Catalog>
+			<Catalog>СМП_КартыПриемника</Catalog>
+			<Catalog>СМП_НаборыКарт</Catalog>
 			<Enum>СМП_ВидыПоказателейСверки</Enum>
 			<Enum>СМП_ВидыСвойств</Enum>
 			<Enum>Приложения</Enum>
@@ -114,6 +128,13 @@
 			<Enum>СМП_СтатусыОбработкиСообщений</Enum>
 			<Enum>ТипыОбъектов</Enum>
 			<Enum>СМП_ВидыОбъектовОбмена</Enum>
+			<Enum>СМП_ВидыПоляКарты</Enum>
+			<Enum>СМП_ВидыПопытокПоиска</Enum>
+			<Enum>СМП_ЕслиНайденоНесколько</Enum>
+			<Enum>СМП_ЕслиНеНайден</Enum>
+			<Enum>СМП_ЕслиПовторно</Enum>
+			<Enum>СМП_ИсточникиСтрок</Enum>
+			<Enum>СМП_СпособыЗаполнения</Enum>
 			<Report>СМП_СверкаДанныхОбмена</Report>
 			<DataProcessor>ВыгрузкаКонвертацииXML</DataProcessor>
 			<DataProcessor>ЗагрузкаКонвертацииXML</DataProcessor>
