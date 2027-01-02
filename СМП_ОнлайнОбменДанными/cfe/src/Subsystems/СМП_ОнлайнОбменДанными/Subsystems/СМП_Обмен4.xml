@@ -21,6 +21,7 @@
 			<Picture/>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.СМП_КартыПриемника</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.СМП_Маршруты</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.СМП_НаборыКарт</xr:Item>
 			</Content>
 		</Properties>

@@ -64,6 +64,9 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<CommonModule>СМП_КартыДанныеПробы</CommonModule>
+			<CommonModule>СМП_КартыТесты</CommonModule>
+			<CommonModule>СМП_МаршрутыДанныеПробы</CommonModule>
+			<CommonModule>СМП_МаршрутыТесты</CommonModule>
 			<CommonModule>СМП_ОбменТестыКонтрольХарнеса</CommonModule>
 		</ChildObjects>
 	</Configuration>
