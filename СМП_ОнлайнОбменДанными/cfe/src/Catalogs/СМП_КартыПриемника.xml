@@ -3367,6 +3367,7 @@
 			<Form>ФормаВыбораОбъекта</Form>
 			<Form>ФормаВыбораПути</Form>
 			<Form>ФормаСписка</Form>
+			<Form>ФормаПроверкиКарт</Form>
 		</ChildObjects>
 	</Catalog>
 </MetaDataObject>
