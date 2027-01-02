@@ -86,11 +86,17 @@
 			<CommonModule>ЗапретРедактированияРеквизитовОбъектовПереопределяемый</CommonModule>
 			<CommonModule>СМП_КартыЗависимости</CommonModule>
 			<CommonModule>СМП_КартыЗначения</CommonModule>
+			<CommonModule>СМП_КартыИМаршрутыПроверка</CommonModule>
+			<CommonModule>СМП_КартыИМаршрутыФорма</CommonModule>
+			<CommonModule>СМП_КартыОписаниеAPI</CommonModule>
 			<CommonModule>СМП_КартыОписаниеОбъекта</CommonModule>
 			<CommonModule>СМП_КартыПриемника</CommonModule>
 			<CommonModule>СМП_КартыПроверка</CommonModule>
 			<CommonModule>СМП_КартыУсловия</CommonModule>
 			<CommonModule>СМП_КоннекторHTTP</CommonModule>
+			<CommonModule>СМП_МаршрутыОтбор</CommonModule>
+			<CommonModule>СМП_МаршрутыПроверка</CommonModule>
+			<CommonModule>СМП_ОбменJSON</CommonModule>
 			<CommonModule>СМП_ОбщегоНазначения</CommonModule>
 			<CommonModule>СМП_ОнлайнОбмен</CommonModule>
 			<CommonModule>СМП_ОнлайнОбменПовтИсп</CommonModule>
@@ -116,6 +122,7 @@
 			<Catalog>ПравилаКонвертацииСвойств</Catalog>
 			<Catalog>Свойства</Catalog>
 			<Catalog>СМП_КартыПриемника</Catalog>
+			<Catalog>СМП_Маршруты</Catalog>
 			<Catalog>СМП_НаборыКарт</Catalog>
 			<Catalog>СМП_ПравилаСверки</Catalog>
 			<Catalog>СМП_УчетныеЗаписиОбменов</Catalog>
@@ -129,7 +136,9 @@
 			<Enum>СМП_ЕслиНайденоНесколько</Enum>
 			<Enum>СМП_ЕслиНеНайден</Enum>
 			<Enum>СМП_ЕслиПовторно</Enum>
+			<Enum>СМП_ИсточникиПоля</Enum>
 			<Enum>СМП_ИсточникиСтрок</Enum>
+			<Enum>СМП_МеханизмыОбмена</Enum>
 			<Enum>СМП_НастройкиОбменов</Enum>
 			<Enum>СМП_СпособыЗаполнения</Enum>
 			<Enum>СМП_СтатусыОбработкиСообщений</Enum>
