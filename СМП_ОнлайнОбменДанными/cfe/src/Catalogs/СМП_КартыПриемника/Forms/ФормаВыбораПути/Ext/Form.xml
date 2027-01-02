@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
@@ -17,26 +17,26 @@
 	<CommandBarLocation>None</CommandBarLocation>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
-		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
 		<CommandBar name="КоманднаяПанель" id="1">
+			<ExtendedTooltip name="КоманднаяПанельРасширеннаяПодсказка" id="23"/>
 			<ChildItems>
 				<Button name="ПоляКомандаВыбрать" id="15">
 					<Type>CommandBarButton</Type>
-					<CommandName>Form.Command.Выбрать</CommandName>
 					<DefaultButton>true</DefaultButton>
+					<CommandName>Form.Command.Выбрать</CommandName>
 					<ExtendedTooltip name="ПоляКомандаВыбратьРасширеннаяПодсказка" id="16"/>
 				</Button>
 			</ChildItems>
 		</CommandBar>
 		<Table name="Поля" id="2">
 			<Representation>Tree</Representation>
-			<DataPath>Поля</DataPath>
-			<ReadOnly>true</ReadOnly>
 			<CommandBarLocation>None</CommandBarLocation>
-			<RowFilter xsi:nil="true"/>
+			<ReadOnly>true</ReadOnly>
+			<DataPath>Поля</DataPath>
 			<ContextMenu name="ПоляКонтекстноеМеню" id="3"/>
 			<AutoCommandBar name="ПоляКоманднаяПанель" id="4"/>
 			<ExtendedTooltip name="ПоляРасширеннаяПодсказка" id="5"/>
@@ -65,8 +65,8 @@
 				<ExtendedTooltip name="ПоляУправлениеПоискомРасширеннаяПодсказка" id="14"/>
 			</SearchControlAddition>
 			<Events>
-				<Event name="BeforeExpand">ПоляПередРазворачиванием</Event>
 				<Event name="Selection">ПоляВыбор</Event>
+				<Event name="BeforeExpand">ПоляПередРазворачиванием</Event>
 			</Events>
 			<ChildItems>
 				<InputField name="ПоляПредставление" id="17">
