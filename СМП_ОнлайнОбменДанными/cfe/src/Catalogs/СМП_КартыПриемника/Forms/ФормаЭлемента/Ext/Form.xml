@@ -2301,6 +2301,7 @@
 										</v8:item>
 									</Title>
 									<Width>10</Width>
+									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="СтрокиПроверкиВажностьКонтекстноеМеню" id="485"/>
 									<ExtendedTooltip name="СтрокиПроверкиВажностьРасширеннаяПодсказка" id="486"/>
 								</InputField>
@@ -2317,6 +2318,7 @@
 										</v8:item>
 									</Title>
 									<Width>16</Width>
+									<HorizontalStretch>false</HorizontalStretch>
 									<ContextMenu name="СтрокиПроверкиГдеКонтекстноеМеню" id="488"/>
 									<ExtendedTooltip name="СтрокиПроверкиГдеРасширеннаяПодсказка" id="489"/>
 								</InputField>

@@ -80,6 +80,7 @@
 						</v8:item>
 					</Title>
 					<Width>25</Width>
+					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="СтрокиПроверкиКартаКонтекстноеМеню" id="20"/>
 					<ExtendedTooltip name="СтрокиПроверкиКартаРасширеннаяПодсказка" id="21"/>
 				</InputField>
@@ -96,6 +97,7 @@
 						</v8:item>
 					</Title>
 					<Width>10</Width>
+					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="СтрокиПроверкиВажностьКонтекстноеМеню" id="23"/>
 					<ExtendedTooltip name="СтрокиПроверкиВажностьРасширеннаяПодсказка" id="24"/>
 				</InputField>
@@ -112,6 +114,7 @@
 						</v8:item>
 					</Title>
 					<Width>16</Width>
+					<HorizontalStretch>false</HorizontalStretch>
 					<ContextMenu name="СтрокиПроверкиГдеКонтекстноеМеню" id="26"/>
 					<ExtendedTooltip name="СтрокиПроверкиГдеРасширеннаяПодсказка" id="27"/>
 				</InputField>
